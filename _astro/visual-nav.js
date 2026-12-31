@@ -1,7 +1,9 @@
 (function(){
   'use strict';
   var TRIGGER = '.filter-btn[data-filter="visual"], .footer-q';
-  var DEST = 'visual.html';
+  // clean URL on the web (GitHub Pages serves /visual for visual.html);
+  // opened from disk the .html file is needed
+  var DEST = location.protocol === 'file:' ? 'visual.html' : 'visual';
   var WAVE_SKIP = '.frame-backdrop,.page-field,.filter-scrim,.bio-overlay,.modal,.cz-root,.cz-panel,iframe,script,style,link,[data-dw-skip],#dw-nav';
   var WAVE_STYLE_V = { anticipation: 0.16, travel: 1.55, rimFade: 1.55, hairlineLinger: 0.26, hairlineFade: 1.55, particleLife: 1.35 };
   var WAVE_STYLE_C = { anticipation: 0.2, travel: 2.0, rimFade: 1.5, hairlineLinger: 0.3, hairlineFade: 1.55, particleLife: 1.45 };
@@ -335,6 +337,16 @@
     var t = e.target;
     if (t && t.closest && t.closest(TRIGGER)) prefetch();
   }, true);
+
+  // opened from disk, clean links need their .html names back
+  if (location.protocol === 'file:') {
+    var fileLinks = document.querySelectorAll('a[href]');
+    for (var fi = 0; fi < fileLinks.length; fi++) {
+      var fh = fileLinks[fi].getAttribute('href');
+      if (fh === './' || fh === '.') fileLinks[fi].setAttribute('href', 'index.html');
+      else if (fh === 'about') fileLinks[fi].setAttribute('href', 'about.html');
+    }
+  }
 
   function idleReady() { setTimeout(scheduleSnapshot, 900); }
   if (document.readyState === 'complete') idleReady();
