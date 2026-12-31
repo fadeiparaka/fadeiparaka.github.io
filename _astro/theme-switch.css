@@ -1,0 +1,62 @@
+/* Icon-only light/dark switch for the top theme buttons (replaces the round
+   icon buttons and the palette/sound customizer). Loaded after the site CSS. */
+.theme-nav-toggle[class],
+.theme-mobile-toggle[class],
+.dock-theme[class] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  cursor: pointer;
+  color: var(--glass-ink);
+  background: color-mix(in srgb, var(--glass) 70%, transparent);
+  -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  backdrop-filter: blur(30px) saturate(1.5);
+  transition: background var(--hov) var(--ease);
+}
+/* the old customizer hid these icons until it swapped in its own */
+:is(.theme-nav-toggle, .theme-mobile-toggle, .dock-theme, #theme-toggle) svg:not(.cz-ico) { visibility: visible; }
+/* one bigger sun/moon icon; the two flow into each other on toggle */
+.ts-ico { position: relative; display: block; width: 20px; height: 20px; flex: none; }
+.ts-ico svg {
+  position: absolute; inset: 0; display: block; width: 100%; height: 100%;
+  transition: opacity .38s var(--ease), transform .55s cubic-bezier(.3, 1.35, .5, 1);
+  will-change: transform, opacity;
+}
+html[data-theme="dark"] .ts-ico .ts-sun { opacity: 0; transform: rotate(-100deg) scale(.28); }
+html:not([data-theme="dark"]) .ts-ico .ts-moon { opacity: 0; transform: rotate(100deg) scale(.28); }
+/* the theme switch flips `theme-switching` for 2 frames (it mutes colour
+   transitions); keep the icon-to-icon morph alive during those frames */
+html.theme-switching .ts-ico svg { transition: opacity .38s var(--ease), transform .55s cubic-bezier(.3, 1.35, .5, 1) !important; }
+
+/* desktop: top-right tile; on the homepage the phones' dock row hides it */
+@media (width <= 820px) {
+  #floating .theme-nav-toggle[class] { display: none; }
+}
+
+/* mobile: above the index, next to the clock */
+.theme-mobile-toggle[class] { border-radius: 13px; }
+
+/* phones: in the dock (the same 48px tile as before) */
+.dock-theme[class] {
+  display: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+}
+@media (width <= 820px) {
+  .dock-theme[class] { display: inline-flex; }
+  /* the about page keeps its 48px tile in the bottom bar */
+  .bar .theme-nav-toggle[class] { width: 48px; height: 48px; border-radius: 13px; }
+}
+
+@media (hover: hover) {
+  .theme-nav-toggle[class]:hover,
+  .theme-mobile-toggle[class]:hover,
+  .dock-theme[class]:hover { background: var(--glass-pill); }
+}

@@ -1,0 +1,267 @@
+.frame, .frame-backdrop, .frame-handle, .frame-size { display: none; }
+
+  /* phones (Dec 21 2026): the same cards as desktop, scaled to a phone. No window
+     here, just the grey ground; the gap is a touch smaller, the margins fixed.
+     (Desktop's values are in the block below.) */
+  @media (max-width: 820px) {
+    html:has(.frame-backdrop[data-tint]) {
+      --frame-bg: var(--ground);
+      --g: 6px;
+      --m: 18px;
+      --q: calc(var(--m) - var(--g));
+    }
+    html:not([data-theme="light"]):has(.frame-backdrop[data-tint]) { --frame-bg: var(--bg); --card-bg: color-mix(in srgb, var(--ink) 5%, var(--bg)); }
+    html:has(.frame-backdrop[data-tint]), html:has(.frame-backdrop[data-tint]) body { background: var(--frame-bg); }
+  }
+
+  @media (min-width: 821px) {
+    html:has(.frame) {
+      /* the margin above and below the window: 24px, or more once the window
+         has been made shorter (it stays centred, like the width) */
+      --frame-m: max(24px, (100vh - var(--frame-h, 100vh)) / 2);
+      --frame-x: min(var(--container-w, var(--container-default)), 100%);
+      /* round corners: between the buttons' 16px and the first, concentric
+         take (16px + the padding, about 36 to 45px), which read too round */
+      --frame-r: var(--card-r, 24px);
+      /* the colour around the window: the page's own, or a quiet grey (`tint`) */
+      --frame-bg: var(--bg);
+      --frame-line: var(--hairline);
+    }
+    /* on the grey, the window needs no line at rest: the outline shows only
+       while it's selected (in ink, with the square corners) */
+    html:has(.frame-backdrop[data-tint]) { --frame-bg: var(--ground); --frame-line: transparent; }
+    /* the cards' spacing (Dec 21 2026), one set for the homepage, /lab and /agents:
+       --g the gap between cards and the inset of a box inside a card; --m the
+       margin words keep from any card or box edge (it scales with the column);
+       --q a box's own padding, so words in a box line up with words outside it.
+       The side margin (--wrap-pad) is --m here, so the bar and the text share it. */
+    html:has(.frame-backdrop[data-tint]) {
+      --g: 8px;
+      --m: clamp(24px, calc(var(--w-eff) * 0.036), 36px);
+      --q: calc(var(--m) - var(--g));
+      --wrap-pad: var(--m);
+    }
+    /* dark themes (Dec 21 2026): the cards are the lighter shade and the ground
+       stays the page's own, so the cards sit on it instead of reading as holes.
+       The cards take --card-bg as their --bg (see the pages' card rules), so
+       anything inside that matches "the background" matches the card. */
+    html:not([data-theme="light"]):has(.frame-backdrop[data-tint]) { --frame-bg: var(--bg); --card-bg: color-mix(in srgb, var(--ink) 5%, var(--bg)); }
+    /* selected (an edge or corner hovered or dragged): square corners */
+    html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) { --frame-r: 0px; }
+    /* selected, the cards too (Dec 21 2026, Rafael: the grey between the cards read
+       dead while only the window lit up): every card in the window goes square with
+       it and takes the same 1px ink line, so the page reads as a set of selected boxes.
+       Two numbers carry it, 0 at rest and 1 selected, eased on <body> (the cards' own
+       transition is the scroll reveal's, so they can't take one): --sel-r squares the
+       corners on the window's timing (quick in, a beat later and slower out), --sel-l
+       fades the line with the window's outline. A card that runs on into the footer
+       has no line along that join; the footer has none along its top. Desktop only. */
+    @property --sel-r { syntax: "<number>"; inherits: true; initial-value: 0; }
+    @property --sel-l { syntax: "<number>"; inherits: true; initial-value: 0; }
+    @media (min-width: 821px) {
+      html:has(.frame-backdrop[data-tint]) body {
+        /* background-color: the light theme's own body fade (LookPath, Monologue), kept */
+        transition: --sel-r 0.4s var(--ease) 0.08s, --sel-l 0.15s var(--ease), background-color 0.6s var(--ease);
+      }
+      html:has(.frame-backdrop[data-tint]):has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) body {
+        --sel-r: 1; --sel-l: 1;
+        transition: --sel-r 0.22s var(--ease), --sel-l 0.15s var(--ease), background-color 0.6s var(--ease);
+      }
+      html:has(.frame-backdrop[data-tint]) :is(.hero-card, main.wrap > .section, .lab, .ed, .about, .article--cards, .site-footer) {
+        --sel-c: calc(var(--card-r) * (1 - var(--sel-r)));
+        --sel-i: color-mix(in srgb, var(--fg) calc(var(--sel-l) * 100%), transparent);
+      }
+      html:has(.frame-backdrop[data-tint]) :is(.hero-card, main.wrap > .section:not(:last-of-type)) {
+        border-radius: var(--sel-c);
+        box-shadow: inset 0 0 0 1px var(--sel-i);
+      }
+      /* the cards that run on into the footer: sides and top */
+      html:has(.frame-backdrop[data-tint]) :is(main.wrap > .section:last-of-type, .lab, .ed, .about, .article--cards) {
+        border-radius: var(--sel-c) var(--sel-c) 0 0;
+        box-shadow: inset 1px 0 0 var(--sel-i), inset -1px 0 0 var(--sel-i), inset 0 1px 0 var(--sel-i);
+      }
+      /* the footer: sides and bottom */
+      html:has(.frame-backdrop[data-tint]) .site-footer {
+        border-radius: 0 0 var(--sel-c) var(--sel-c);
+        box-shadow: inset 1px 0 0 var(--sel-i), inset -1px 0 0 var(--sel-i), inset 0 -1px 0 var(--sel-i);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html:has(.frame-backdrop[data-tint]) body,
+        html:has(.frame-backdrop[data-tint]):has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) body {
+          transition: --sel-r 0.15s var(--ease), --sel-l 0.15s var(--ease), background-color 0.6s var(--ease);
+        }
+      }
+    }
+    /* the page itself starts and ends inside the window */
+    html:has(.frame) body { padding-top: var(--frame-m); padding-bottom: var(--frame-m); }
+
+    /* The backdrop: the transparency checkerboard, as if the page were an
+       empty layer and the window the only solid thing on it. One fixed layer
+       over the whole screen with a window-shaped hole cut out of it (a mask
+       built from the window's own size variables, so it follows every resize
+       with no script). Being opaque everywhere else, it also hides whatever
+       scrolls past the window's top and bottom edges. (--sink shrinks the
+       hole with the window when a modal pushes the page back.) The squares are one
+       small step from the page colour toward the text colour, so it stays
+       quiet in both themes and flips with the theme toggle. */
+    .frame-backdrop {
+      --ck: color-mix(in srgb, var(--fg) 3.5%, var(--frame-bg));
+      display: block; position: fixed; inset: 0; z-index: 44; pointer-events: none;
+      background: var(--frame-bg);
+      -webkit-mask:
+        linear-gradient(#000 0 0) calc(50% + var(--hx, 0px)) 50% / calc(var(--frame-x) * var(--sink, 1)) calc((100% - 2 * var(--frame-m)) * var(--sink, 1)) no-repeat,
+        linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask:
+        linear-gradient(#000 0 0) calc(50% + var(--hx, 0px)) 50% / calc(var(--frame-x) * var(--sink, 1)) calc((100% - 2 * var(--frame-m)) * var(--sink, 1)) no-repeat,
+        linear-gradient(#000 0 0);
+      mask-composite: exclude;
+    }
+    :root[data-theme="light"] .frame-backdrop { --ck: color-mix(in srgb, var(--fg) 4.5%, var(--frame-bg)); }
+    /* plain at rest; the checkerboard shows only while the window is being
+       handled (an edge or corner hovered or dragged), the way a design tool
+       shows the transparency grid when it matters, and fades away after */
+    .frame-backdrop::before {
+      content: ""; position: absolute; inset: 0;
+      background: repeating-conic-gradient(var(--ck) 0 25%, var(--frame-bg) 0 50%) 0 0 / 16px 16px;
+      opacity: 0;
+      transition: opacity 0.5s var(--ease);
+    }
+    html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) .frame-backdrop::before {
+      opacity: 1;
+      transition-duration: 0.25s;
+    }
+
+    .frame {
+      /* under the handles (45/46), so an edge's grip covers the line it sits
+         on; the handles are see-through elsewhere, so the squares still show */
+      display: block; position: fixed; z-index: 44; pointer-events: none;
+      top: var(--frame-m); bottom: var(--frame-m);
+      left: calc(50% + var(--hx, 0px) - var(--frame-x) / 2); width: var(--frame-x);
+      border: 1px solid var(--frame-line);
+      border-radius: var(--frame-r);
+      /* the round corners leave four little notches between the curve and the
+         backdrop's square hole: a ring in the surround's colour just outside the outline
+         fills them (half the radius covers a notch), so nothing scrolling by
+         shows in them. It shrinks away with the radius. */
+      outline: calc(var(--frame-r) * 0.5) solid var(--frame-bg);   /* an outline, not a shadow, so only its width
+                                                                     animates: its colour flips with the theme at once */
+      /* going back to round: a beat after the squares leave, and a little slower */
+      transition: border-color 0.15s var(--ease),
+        border-radius 0.4s var(--ease) 0.08s, outline-width 0.4s var(--ease) 0.08s;
+    }
+    /* going square: quick, so the squares have corners to land on */
+    html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) .frame {
+      transition: border-color 0.15s var(--ease), border-radius 0.22s var(--ease), outline-width 0.22s var(--ease);
+    }
+    /* design-tool corner squares, only while the window is selected: they pop
+       in one after another, clockwise from the top left, on a small spring,
+       once the corners are square; and all leave at once, quickly */
+    .frame__sq {
+      position: absolute; width: 7px; height: 7px;
+      background: var(--bg); box-shadow: 0 0 0 1px var(--fg);
+      opacity: 0; transform: scale(0.4);
+      transition: opacity 0.12s var(--ease), transform 0.12s var(--ease);
+    }
+    html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) .frame__sq {
+      opacity: 1; transform: none;
+      transition: opacity 0.12s var(--ease) var(--sq-d), transform 0.42s var(--sq-spring) var(--sq-d);
+    }
+    .frame {
+      /* a spring with one soft overshoot (damped, about 20% past) */
+      --sq-spring: linear(0, 0.097, 0.323, 0.593, 0.843, 1.034, 1.152, 1.202, 1.197, 1.159, 1.105, 1.051, 1.007, 0.976, 0.961, 0.958, 0.964, 0.974, 0.985, 0.995, 1.003, 1.007, 1.009, 1.008, 1);
+    }
+    .frame__sq--tl { --sq-d: 0.08s; }
+    .frame__sq--tr { --sq-d: 0.13s; }
+    .frame__sq--br { --sq-d: 0.18s; }
+    .frame__sq--bl { --sq-d: 0.23s; }
+    @media (prefers-reduced-motion: reduce) {
+      /* the same change, as a plain quick fade: no pop, no stagger */
+      .frame, html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) .frame {
+        transition: border-color 0.15s var(--ease), border-radius 0.15s var(--ease), outline-width 0.15s var(--ease);
+      }
+      .frame__sq, html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) .frame__sq {
+        transform: none; transition: opacity 0.15s var(--ease);
+      }
+    }
+    .frame__sq--tl { top: -4px; left: -4px; }
+    .frame__sq--tr { top: -4px; right: -4px; }
+    .frame__sq--bl { bottom: -4px; left: -4px; }
+    .frame__sq--br { bottom: -4px; right: -4px; }
+    /* selected: while an edge or corner is hovered or dragged */
+    /* in the ink colour (white on dark, black on light), at the frame's own
+       1px; the squares and grips use the same weight */
+    html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) .frame { border-color: var(--fg); }
+    /* the side handles' grips (the pages' own) in the same ink */
+    html:has(.frame) .col-handle__grip { box-shadow: 0 0 0 1px var(--fg); }
+
+    /* the pages' own pinned pieces move inside the window */
+    html:has(.frame) :is(.wrap, .lab, .ed, .about) { border-left: 0; border-right: 0; }   /* the frame draws the sides */
+    html:has(.frame) .col-handle:not(.col-handle--split) { top: var(--frame-m); bottom: var(--frame-m); }
+    /* no per-side line of its own (the whole outline lights up instead): the grip
+       sits on the frame's own line (the right handle centred on the line drawn
+       just inside the frame's edge) */
+    html:has(.frame) .col-handle:not(.col-handle--split)::before { display: none; }
+    html:has(.frame) .col-handle--right { margin-left: -8px; }
+    html:has(.frame) .floating { top: calc(var(--frame-m) + var(--wrap-pad)); }
+    html:has(.frame) :is(.bar, .ed-bar) { top: calc(var(--frame-m) + var(--wrap-pad)); }
+    /* the top bars sit just under the backdrop (44), so when they slide in
+       they come out from behind the window's top edge, not from the top of
+       the screen; once in, they're inside the window, clear of the bands */
+    html:has(.frame) :is(.floating, .bar, .ed-bar) { z-index: 43; }
+    html:has(.frame) .filter-scrim { bottom: calc(var(--frame-m) - 56px); }
+    html:has(.frame) .edges {
+      /* the column has no side borders here (the frame draws them), so the
+         glow spans the column exactly and its light starts flush against the
+         frame's line */
+      margin-left: 0; margin-right: 0;
+      top: var(--frame-m); height: calc(100vh - 2 * var(--frame-m));
+      margin-bottom: calc(var(--lab-pt) - (100vh - 2 * var(--frame-m)));
+    }
+  }
+
+  /* handles: where there's room to drag, with a real pointer (the side
+     handles' own rule) */
+  @media (min-width: 840px) and (pointer: fine) {
+    .frame-handle { display: flex; position: fixed; z-index: 46; align-items: center; justify-content: center; }
+    .frame-handle--top, .frame-handle--bottom {
+      left: calc(50% + var(--hx, 0px) - var(--frame-x) / 2 + 8px); width: calc(var(--frame-x) - 16px);
+      height: 15px; cursor: row-resize;
+    }
+    .frame-handle--top { top: calc(var(--frame-m) - 7px); }
+    .frame-handle--bottom { bottom: calc(var(--frame-m) - 7px); }
+    .frame-handle__grip {
+      width: 40px; height: 5px; border-radius: 3px;
+      background: var(--bg); box-shadow: 0 0 0 1px var(--fg);
+      opacity: 0; transform: scaleX(0.5);
+      transition: opacity 0.15s var(--ease), transform 0.15s var(--ease);
+    }
+    .frame-handle:hover .frame-handle__grip, .frame-handle.is-dragging .frame-handle__grip { opacity: 1; transform: none; }
+    /* the frame's own side handles (pages without their own): the width */
+    .frame-handle--side {
+      top: calc(var(--frame-m) + 8px); bottom: calc(var(--frame-m) + 8px); width: 15px; cursor: col-resize;
+    }
+    .frame-handle--left { left: calc(50% + var(--hx, 0px) - var(--frame-x) / 2 - 7px); }
+    .frame-handle--right { left: calc(50% + var(--hx, 0px) + var(--frame-x) / 2 - 8px); }
+    .frame-handle--side .frame-handle__grip { width: 5px; height: 40px; transform: scaleY(0.5); }
+    .frame-handle--side:hover .frame-handle__grip, .frame-handle--side.is-dragging .frame-handle__grip { transform: none; }
+    .frame-handle--corner { width: 17px; height: 17px; }
+    .frame-handle--tl { top: calc(var(--frame-m) - 8px); left: calc(50% + var(--hx, 0px) - var(--frame-x) / 2 - 8px); cursor: nwse-resize; }
+    .frame-handle--br { bottom: calc(var(--frame-m) - 8px); left: calc(50% + var(--hx, 0px) + var(--frame-x) / 2 - 9px); cursor: nwse-resize; }
+    .frame-handle--tr { top: calc(var(--frame-m) - 8px); left: calc(50% + var(--hx, 0px) + var(--frame-x) / 2 - 9px); cursor: nesw-resize; }
+    .frame-handle--bl { bottom: calc(var(--frame-m) - 8px); left: calc(50% + var(--hx, 0px) - var(--frame-x) / 2 - 8px); cursor: nesw-resize; }
+    /* the size badge: beside the cursor while any edge or corner is dragged
+       (the script moves it; it fades in and out, never slides) */
+    .frame-size {
+      display: block; position: fixed; z-index: 2147483000; pointer-events: none;   /* above everything, the nav included */
+      left: 0; top: 0; opacity: 0;
+      padding: 3px 6px; border-radius: 4px;
+      background: var(--fg); color: var(--bg);
+      font: 500 11px/1.2 var(--font-text); font-variant-numeric: tabular-nums; letter-spacing: 0.01em;
+      white-space: nowrap;
+      transition: opacity 0.15s var(--ease);
+    }
+    html:has(.frame-handle.is-dragging, .col-handle:not(.col-handle--split).is-dragging) .frame-size { opacity: 1; }
+    html:has(.frame-handle.is-dragging) { cursor: inherit; }
+    html:has(.frame-handle.is-dragging) * { user-select: none; }
+  }

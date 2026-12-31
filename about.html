@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-hkbrpulz><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Rafael Cespedes is a designer in New York City, by way of Santiago, Dominican Republic: ten years across brand and product, now at Robinhood."><!-- Mobile browser UI (Safari/Chrome toolbar + status bar) tint. Two metas
+         keyed to prefers-color-scheme; toggling color-scheme on :root (driven by
+         data-theme, see global.css) makes Safari re-pick + repaint the bar live. --><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C0C0C" media="(prefers-color-scheme: dark)"><link rel="canonical" href="https://rafaelcespedes.com/about"><!-- Open Graph / Twitter (social preview, from the original cargo.site).
+         A page that passes `published` is an article: og:type changes, the date
+         is declared, and the JSON-LD below tells Google what it is looking at
+         rather than leaving it to infer a headline from the markup. --><meta property="og:type" content="website"><meta property="og:site_name" content="Rafael Cespedes"><meta property="og:title" content="About · Rafael Cespedes"><meta property="og:description" content="Rafael Cespedes is a designer in New York City, by way of Santiago, Dominican Republic: ten years across brand and product, now at Robinhood."><meta property="og:url" content="https://rafaelcespedes.com/about"><meta property="og:image" content="https://rafaelcespedes.com/og/home-r-v1.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="About · Rafael Cespedes"><meta name="twitter:description" content="Rafael Cespedes is a designer in New York City, by way of Santiago, Dominican Republic: ten years across brand and product, now at Robinhood."><meta name="twitter:image" content="https://rafaelcespedes.com/og/home-r-v1.jpg"><!-- The agent view: the same site as plain text and data, for AI agents.
+         Shown to people too, at /agents. --><link rel="alternate" type="text/markdown" href="https://rafaelcespedes.com/about.md" title="This page as markdown"><link rel="alternate" type="text/plain" href="llms.txt" title="Agent-readable summary (llms.txt)"><link rel="alternate" type="application/json" href="profile.json" title="Profile as structured data"><!-- Favicon: the original cargo.site colour grid as rounded tiles, white
+         centre. SVG for crisp modern browsers, .ico (16–192px) as the fallback. --><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="favicon.png" type="image/png" sizes="512x512"><!-- Saved to a phone's home screen: the Twin slots R, black on white like the link preview (Rafael's pick, Dec 25 2026).
+         Square and opaque on purpose, the phone rounds the corners. The short name fits under the icon. --><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Rafael"><!-- The site face, fetched first thing so text doesn't settle in a fallback
+         and then visibly swap (the "shake" on refresh) --><!-- (Google's Inter used to load here as the display face; ABC Monument
+         Grotesk covers every character the site shows, so it went: one less
+         stylesheet from another server holding up the first paint) --><!-- hold the first paint until the whole page is parsed (Chrome), so the
+         homepage ⇄ /lab transition captures the finished page: scroll restored,
+         bar docked. Static pages, so the wait is a few ms. --><link rel="expect" href="#page-end" blocking="render"><!-- page-specific additions (e.g. the agent view's mono font) --><!-- Google Analytics (gtag.js). The visit is queued right away; the library
+         itself (~180KB, the heaviest file on the page) is fetched once the page
+         has loaded, so it doesn't compete with the fonts and images for the
+         first paint. --><script>
+      // iOS Safari only shows :active (the controls' press) when a touch listener exists
+      document.addEventListener("touchstart", function () {}, { passive: true });
+      // the bar's pieces have faded in (.dock-piece, global.css)
+      document.addEventListener("animationend", function (e) {
+        if (e.animationName === "dock-fade") document.documentElement.classList.add("dock-in");
+      });
+    </script><title>Досье — Фадей Парака</title><!-- Set theme before paint to avoid a flash of the wrong theme --><script>(function(){const fixedTheme = null;
+const PALMAP = {"blue":["dark","#002FA7"],"plum":["dark","#2A1332"],"wine":["dark","#640322"],"amber":["dark","#140C00"],"lime":["light","#9BBC0F"],"rust":["light","#F7F4EC"],"sky":["light","#D6E2EC"],"paper":["light","#EEEBE3"],"orange":["light","#FF6A22"],"olive":["dark","#3A3E2E"]};
+
+      (function () {
+        // Own scroll restoration: a reloaded tab (e.g. mobile evicting a
+        // backgrounded tab) must start at the top, not restore a stale offset
+        // against a not-yet-final, JS-sized layout. bfcache still keeps position.
+        try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
+        // Follow the device's own appearance setting (prefers-color-scheme); a manual
+        // toggle (stored) overrides it and sticks from then on.
+        var theme = "light";
+        try {
+          if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+        } catch (e) {}
+        try {
+          var stored = localStorage.getItem("theme");
+          if (stored === "light" || stored === "dark") theme = stored;
+        } catch (e) {}
+        // No manual choice yet: keep following the device while the page is open.
+        try {
+          var sysDark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+          var onSysTheme = function (ev) {
+            var manual = null;
+            try { manual = localStorage.getItem("theme"); } catch (e) {}
+            if (manual === "light" || manual === "dark") return;
+            document.documentElement.setAttribute("data-theme", ev.matches ? "dark" : "light");
+            if (window.themeSwitchFrame) window.themeSwitchFrame();
+            document.dispatchEvent(new CustomEvent("themechange"));
+            if (window.syncThemeLabel) window.syncThemeLabel();
+          };
+          if (sysDark) {
+            if (sysDark.addEventListener) sysDark.addEventListener("change", onSysTheme);
+            else if (sysDark.addListener) sysDark.addListener(onSysTheme);
+          }
+        } catch (e) {}
+        // A page can fix its theme (always light, for photos).
+        // The visitor's stored choice is left alone for the rest of the site.
+        if (fixedTheme) theme = fixedTheme;
+        // Palettes were removed: only light and dark remain. Pages with a fixed theme keep their own.
+        var pal = null;
+        try { localStorage.removeItem("palette"); } catch (e) {}
+        if (pal && PALMAP[pal] && !fixedTheme) {
+          theme = PALMAP[pal][0];
+          document.documentElement.setAttribute("data-palette", pal);
+          document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.setAttribute("content", PALMAP[pal][1]); });
+        }
+        // data-theme drives color-scheme (via CSS); the two media-scoped theme-color
+        // metas make the browser toolbar follow the SYSTEM appearance live.
+        document.documentElement.setAttribute("data-theme", theme);
+        // Restore a previously dragged column width before paint (no flash).
+        // Again when the page comes back from the back/forward cache: the
+        // width may have been changed on another page in the meantime (the
+        // homepage and /lab share it), and the restored page would otherwise
+        // keep the old one until the next drag. And when the browser window
+        // is resized: a narrower window squeezes the column (24px from each
+        // side), and a wider one gives back the saved width, instead of
+        // keeping the squeezed one until the next page load.
+        var applySize = function () {
+          var html = document.documentElement, was = html.style.cssText;
+          try {
+            const cw = NaN;
+            if (cw && cw >= 600) {   // matches MIN in the drag handler (homepage + /lab)
+              // on desktop the window keeps 24px from each side (as it does top and bottom)
+              html.style.setProperty("--container-w", Math.min(cw, window.innerWidth > 820 ? window.innerWidth - 48 : window.innerWidth) + "px");
+            } else html.style.removeProperty("--container-w");   // reset (double-click) elsewhere
+            // and its dragged height (the window frame on the homepage + /lab, desktop)
+            const ch = NaN;
+            if (ch && ch >= 500) html.style.setProperty("--frame-h", ch + "px");
+            else html.style.removeProperty("--frame-h");
+          } catch (e) {}
+          return html.style.cssText !== was;
+        };
+        applySize();
+        window.addEventListener("pageshow", function (e) {
+          // the pages refit their type (and the R) on resize, before the next frame
+          if (e.persisted && applySize()) window.dispatchEvent(new Event("resize"));
+        });
+        // a real window resize only (the drag handles send their own, untrusted,
+        // mid-drag, before the new width is saved); this runs before the pages'
+        // own resize handlers, so they fit to the width set here
+        window.addEventListener("resize", function (e) { if (e.isTrusted) applySize(); });
+        // Homepage ⇄ /lab view transition (src/styles/home-lab-transition.css):
+        // the page we're leaving notes that a transition is under way, so the
+        // page we land on skips its own entrance (loader, dock rise) and lets
+        // the transition carry it instead.
+        try {
+          const t = +(sessionStorage.getItem("vt-nav") || 0);
+          if (t && Date.now() - t < 4000) {
+            document.documentElement.classList.add("vt-arrive");
+          }
+          sessionStorage.removeItem("vt-nav");
+        } catch (e) {}
+        // (a page restored from the back/forward cache doesn't run the lines
+        // above again, so it clears the note here)
+        window.addEventListener("pageshow", (e) => { if (e.persisted) try { sessionStorage.removeItem("vt-nav"); } catch (err) {} });
+        window.addEventListener("pageswap", (e) => {
+          try {
+            if (e.viewTransition) {
+              // only homepage ⇄ /lab run the transition; any other page aborts it
+              // (and the promises would reject noisily), so note only those
+              var to = "";
+              try { to = new URL(e.activation.entry.url).pathname; } catch (err2) {}
+              var vt = e.viewTransition, quiet = function () {};
+              [vt.ready, vt.finished, vt.updateCallbackDone].forEach(function (pr) { pr && pr.catch(quiet); });
+              // only a real move between the two counts; the homepage
+              // avatar (a link to "/" while already on "/") must not
+              var from = location.pathname;
+              var between = (from === "/" && to === "/lab") || (from === "/lab" && to === "/");
+              if (between) sessionStorage.setItem("vt-nav", String(Date.now()));
+              else vt.skipTransition();
+            }
+            if (location.pathname === "/") sessionStorage.setItem("home-y", String(Math.round(scrollY)));
+          } catch (err) {}
+        });
+      })();
+    })();</script><link rel="stylesheet" href="_astro/Base.DWia0oyM.css"><link rel="stylesheet" href="_astro/WindowFrame.DB8FqGFB.css"><link rel="stylesheet" href="_astro/home-lab-transition.eNjhtzDZ.css"><link rel="stylesheet" href="_astro/about.CK-0rHZw.css"><link rel="stylesheet" href="_astro/theme-switch.css"><link rel="stylesheet" href="_astro/footer-beam.css"><style id="footer-q">.site-footer .footer-cols, .site-footer .footer-meta, .site-footer .footer-rule { display: none !important; }.site-footer[class] { position: relative; display: flex; align-items: center; justify-content: center; min-height: 84px; }.footer-q { position: absolute; inset: 0 8px 8px; display: flex; align-items: center; justify-content: center; overflow: hidden; --beam-strength: 1.8; --pulse-glow-boost: 1.22; appearance: none; -webkit-appearance: none; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; border-radius: 16px; font-family: var(--font-text); font-weight: 400; font-size: 1.05rem; line-height: 1; color: color-mix(in srgb, var(--ink) 65%, transparent); -webkit-tap-highlight-color: transparent; }.footer-q:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }@media (max-width: 820px) { .site-footer[class] { min-height: 72px; } .footer-q { border-radius: 14px; } }</style><script defer src="_astro/footer-beam.js"></script><script defer src="_astro/local-about.js"></script><script defer src="_astro/distortion-waves.js"></script><script defer src="_astro/visual-nav.js"></script><style id="about-photo-theme">html[data-theme="dark"] .ab-photo img.ab-photo__light { display: none !important; }html:not([data-theme="dark"]) .ab-photo img.ab-photo__dark { display: none !important; }</style><style id="no-frame-resize">.frame-handle, .frame-size, .col-handle--left, .col-handle--right { display: none !important; }</style></head><body data-astro-cid-hkbrpulz><!-- Page load (homepage): no loader any more, the page simply fades in.
+         It holds (invisible) until the webfonts are in, because the homepage
+         sizes its display copy to the measured width of its widest line: shown
+         earlier, the hero and the index would visibly resize a beat after the
+         page appears. Capped at 1200ms so a font that never arrives can't hold
+         the page. On release it shows at once (no fade of its own): the
+         homepage then rises its sections in from below, one after another,
+         and "loaded" starts the dock's rise ("page-shown" tells the page).
+         It waits for two things: the display face itself (fonts.load, not
+         fonts.ready, which can settle before the page has even asked for the
+         font) and the homepage's script saying it has fitted and hidden its
+         sections (window.__pageReady), so the first frame shown is the real one.
+         Arriving by the homepage ⇄ /lab transition, the transition is the
+         entrance, so nothing fades in and the bar shows at once; but a page
+         that sizes itself (the homepage, waitReady) still keeps its column
+         hidden (vt-hold) until that's done. Its script runs only once the page
+         has been read in full, and the browser may draw the arriving page
+         before that: type at its unfitted size, wider than the column (in a
+         narrower saved width, far wider), the lists unfolded, no R, scrolled
+         to the top. Usually it's a few milliseconds, under the transition's
+         fade; just after a new deploy (scripts not cached yet) it's long
+         enough to see. --><script>(function(){const faces = ["400 1em \"Helvetica Neue\""];
+
+  var r = document.documentElement;
+  if (document.fonts) {
+    r.classList.add("enter-hold");
+    // the faces themselves, not fonts.ready (that can settle before the page
+    // has even asked for them); 900ms at most
+    window.__facesIn = Promise.race([
+      Promise.all(faces.map(function (f) { return document.fonts.load(f); })).catch(function () {}),
+      new Promise(function (done) { setTimeout(done, 900); }),
+    ]);
+    setTimeout(function () { r.classList.remove("enter-hold"); }, 2500);   // never stuck hidden
+  }
+})();</script><noscript><style>html.enter-hold [data-enter] { opacity: 1 !important; }</style></noscript><div class="frame-backdrop" data-tint aria-hidden="true"></div><div class="frame" aria-hidden="true"><span class="frame__sq frame__sq--tl"></span><span class="frame__sq frame__sq--tr"></span><span class="frame__sq frame__sq--bl"></span><span class="frame__sq frame__sq--br"></span></div><div class="ab-scrim" aria-hidden="true" data-astro-cid-ta2fbyqs></div><div class="bar" id="bar" data-astro-cid-ta2fbyqs><div class="bar__left" data-astro-cid-ta2fbyqs><a class="dock-logo vt-dock-avatar dock-piece" href="index.html" aria-label="Rafael Cespedes — home" data-astro-cid-ta2fbyqs><img src="bio/fadei.webp" alt="" data-astro-cid-ta2fbyqs></a></div><div class="bar__right" data-astro-cid-ta2fbyqs><button class="theme-nav-toggle vt-dock-theme dock-piece" type="button" role="switch" aria-checked="false" aria-label="Dark theme" data-astro-cid-ta2fbyqs><span class="ts-ico" aria-hidden="true"><svg class="ts-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.4M12 18.9v2.4M2.7 12h2.4M18.9 12h2.4M5.42 5.42l1.7 1.7M16.88 16.88l1.7 1.7M18.58 5.42l-1.7 1.7M7.12 16.88l-1.7 1.7"/></svg><svg class="ts-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 14.7A8.7 8.7 0 0 1 9.3 3.6 8.7 8.7 0 1 0 20.4 14.7Z"/></svg></span></button></div></div><main class="about" id="about" data-enter data-astro-cid-ta2fbyqs><!-- the photo, where /lab has its R --><figure class="ab-photo" data-astro-cid-ta2fbyqs><img class="ab-photo__light" src="bio/portrait-2.webp" alt="Фадей Парака с другом" width="1800" height="1200" decoding="async" fetchpriority="high" data-astro-cid-ta2fbyqs><img class="ab-photo__dark" src="bio/portrait-dark.webp" alt="Фадей Парака с другом" width="1800" height="1200" decoding="async" data-astro-cid-ta2fbyqs></figure><header class="ab-head" data-astro-cid-ta2fbyqs><!-- no visible title (Rafael, Dec 21: "it's clear it's an about section");
+           kept for screen readers and the page outline --><h1 class="ab-sr" data-astro-cid-ta2fbyqs>About Rafael Cespedes</h1><p class="ab-fit ab-lede" data-astro-cid-ta2fbyqs><span class="lede-d" data-astro-cid-ta2fbyqs>I’m a designer in New York City,<br data-astro-cid-ta2fbyqs>by way of Santiago, Dominican Republic.</span><span class="lede-m" data-astro-cid-ta2fbyqs>I’m a designer in New York,<br data-astro-cid-ta2fbyqs>by way of Santiago, RD.</span></p></header><!-- Fit-text (/lab's): the head set at the homepage's size, or smaller if
+         its widest line wouldn't fit. Run here, during parsing, so the head is
+         sized before the first frame. --><script>
+      (function () {
+        var el = document.getElementById("about");
+        var fit = function () {
+          var head = el && el.querySelector(".ab-head");
+          if (!head) return;
+          var cs = getComputedStyle(head);
+          var avail = head.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+          if (avail <= 0) return;
+          var REF = 100;
+          el.style.setProperty("--fit", REF + "px");
+          var widest = function (n) {
+            if (!n) return 0;
+            var range = document.createRange(); range.selectNodeContents(n);
+            var lines = {}, w = 0, rects = range.getClientRects();
+            for (var i = 0; i < rects.length; i++) {
+              var k = Math.round(rects[i].top), c = lines[k] || (lines[k] = { l: Infinity, r: -Infinity });
+              c.l = Math.min(c.l, rects[i].left); c.r = Math.max(c.r, rects[i].right);
+            }
+            for (var key in lines) w = Math.max(w, lines[key].r - lines[key].l);
+            return w;
+          };
+          var phone = window.matchMedia("(max-width: 820px)").matches;
+          var ratio = phone ? 0.07105 : 0.07315;
+          try { var rr = parseFloat(localStorage.getItem(phone ? "home-fit-m" : "home-fit-d") || ""); if (rr > 0.03 && rr < 0.2) ratio = rr; } catch (e) {}
+          var maxW = widest(el.querySelector(phone ? ".lede-m" : ".lede-d"));
+          if (maxW <= 0) return;
+          el.style.setProperty("--fit", Math.min(ratio * avail, REF * (avail / maxW)) + "px");
+        };
+        window.__aboutFit = fit;
+        fit();
+      })();
+    </script><!-- X, email, LinkedIn, GitHub: icons in the theme control's box --><nav class="ab-links" aria-label="Elsewhere" data-astro-cid-ta2fbyqs><a class="ab-ico" href="https://x.com/rafcespedes" aria-label="X (Twitter)" title="X (Twitter)" target="_blank" rel="noopener" data-astro-cid-ta2fbyqs><svg class="ab-ico__brand" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-ta2fbyqs><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" data-astro-cid-ta2fbyqs></path></svg></a><a class="ab-ico" href="mailto:rafcesp@gmail.com" aria-label="Email rafcesp@gmail.com" title="Email rafcesp@gmail.com" data-astro-cid-ta2fbyqs><svg class="ab-ico__line" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-ta2fbyqs><rect x="2.9" y="4.9" width="18.2" height="14.2" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.8" data-astro-cid-ta2fbyqs></rect><path d="M3.6 6.6 12 12.5l8.4-5.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-ta2fbyqs></path></svg></a><a class="ab-ico" href="https://www.linkedin.com/in/rafaelcespedes/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener" data-astro-cid-ta2fbyqs><svg class="ab-ico__brand ab-ico__brand--in" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-ta2fbyqs><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z" data-astro-cid-ta2fbyqs></path></svg></a><a class="ab-ico" href="https://github.com/rafaelcespedes" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener" data-astro-cid-ta2fbyqs><svg class="ab-ico__brand" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-ta2fbyqs><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" data-astro-cid-ta2fbyqs></path></svg></a></nav><div class="ab-boxes" data-astro-cid-ta2fbyqs><section class="ab-box ab-story" aria-label="Story" data-astro-cid-ta2fbyqs><p data-astro-cid-ta2fbyqs>My family moved to the US when I was twelve. We didn’t have much, my parents didn’t have formal educations, and I landed in a new country figuring things out on my own. Making things was how I made sense of it: taking apart computers, folding origami, building kites, drawing constantly. I still can’t get through a day without unpacking how the world around me works. Everything is designed, and I’ve never stopped noticing.</p><p data-astro-cid-ta2fbyqs>That instinct became a career. Over the last ten-plus years I’ve built digital brands and products. Not as separate disciplines, but as one system, where how something looks, feels, and works is a single decision. I’ve done it across nearly every kind of environment: scrappy internships, creative agencies, big tech, startups, and my own independent practice.</p><p data-astro-cid-ta2fbyqs>Lately I’ve been designing instruments instead of artifacts. With AI I can build my own tools now, and it’s changed how I work more than anything in years. LAB is where those live.</p><p data-astro-cid-ta2fbyqs>I believe design is one of the few real levers we have on how people live, so I try to earn every choice. I don’t make things loud for the sake of it, and I don’t simplify them past the point where they stop meaning anything. Find the idea, cut the noise, protect the intent.</p><p data-astro-cid-ta2fbyqs>Currently a Designer on Robinhood’s Product Creative team. I’m also taking on select freelance work, and always up for a good conversation. Reach me at rafcesp@gmail.com.</p></section><!-- role and dates only (Rafael, Dec 21: the details are on LinkedIn;
+           the descriptions stay in bio.js and the agent files) --><section class="ab-box" aria-labelledby="ab-exp" data-astro-cid-ta2fbyqs><h2 class="ab-label" id="ab-exp" data-astro-cid-ta2fbyqs>Experience</h2><ol class="ab-rows" data-astro-cid-ta2fbyqs><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Senior Visual Designer, Product Creative, Robinhood</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>Aug 2026–Present</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Principal, Rafael Cespedes, I.D.P.</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>Feb 2022–Present</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Lead Product Designer, Creative Intelligence, Vidmob</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>Dec 2019–Feb 2022</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Senior Designer, Vidmob</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>Dec 2018–Nov 2019</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Senior Designer, IBM</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>Jul 2017–Nov 2018</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>UI/UX Designer, Resource/Ammirati</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>May 2015–Jul 2017</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Design Intern, Brooklyn Navy Yard</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>Jun 2013–Feb 2014</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Design Intern, NYC College of Technology</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>Jan 2012–Dec 2012</p></li></ol></section><section class="ab-box" aria-labelledby="ab-ex" data-astro-cid-ta2fbyqs><h2 class="ab-label" id="ab-ex" data-astro-cid-ta2fbyqs>Expertise</h2><div class="ab-cols" data-astro-cid-ta2fbyqs><div data-astro-cid-ta2fbyqs><p class="ab-sub" data-astro-cid-ta2fbyqs>Verticals</p><ul class="ab-list" data-astro-cid-ta2fbyqs><li data-astro-cid-ta2fbyqs>Enterprise AI</li><li data-astro-cid-ta2fbyqs>DeFi</li><li data-astro-cid-ta2fbyqs>Fintech</li><li data-astro-cid-ta2fbyqs>Adtech</li><li data-astro-cid-ta2fbyqs>Social Media</li><li data-astro-cid-ta2fbyqs>Real Estate</li></ul></div><div data-astro-cid-ta2fbyqs><p class="ab-sub" data-astro-cid-ta2fbyqs>Horizontals</p><ul class="ab-list" data-astro-cid-ta2fbyqs><li data-astro-cid-ta2fbyqs>Blockchain &amp; Web3</li><li data-astro-cid-ta2fbyqs>Agentic &amp; Chatbot AI</li><li data-astro-cid-ta2fbyqs>Dashboards</li><li data-astro-cid-ta2fbyqs>Data Visualization</li><li data-astro-cid-ta2fbyqs>Gamification</li><li data-astro-cid-ta2fbyqs>High-Density IA</li><li data-astro-cid-ta2fbyqs>Design Systems</li><li data-astro-cid-ta2fbyqs>Design Strategy</li><li data-astro-cid-ta2fbyqs>Product Strategy</li></ul></div></div></section><section class="ab-box" aria-labelledby="ab-rec" data-astro-cid-ta2fbyqs><h2 class="ab-label" id="ab-rec" data-astro-cid-ta2fbyqs>Recognition</h2><ul class="ab-rows" data-astro-cid-ta2fbyqs><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Awwwards Site of the Day</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>2024</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Awwwards Site of the Day</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>2022</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>Awwwards Site of the Month</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>2022</p></li><li class="ab-row" data-astro-cid-ta2fbyqs><p class="ab-row__main" data-astro-cid-ta2fbyqs>FWA Site of the Month</p><p class="ab-row__side" data-astro-cid-ta2fbyqs>2022</p></li></ul></section><section class="ab-box" aria-labelledby="ab-cl" data-astro-cid-ta2fbyqs><h2 class="ab-label" id="ab-cl" data-astro-cid-ta2fbyqs>Clients</h2><p class="ab-run" data-astro-cid-ta2fbyqs>Nintendo, IBM, Chanel, UPS, UBS, BMW, Live Nation, JetBlue, Mediaocean, Snapchat, VidMob, Markor, Manhattan Skyline, Brodsky, Jerry Seinfeld, Brooklyn Bowl, Labatt, Montauk Brewing Company, Brooklyn Navy Yard, New York City College of Technology, and more.</p></section></div></main><footer class="site-footer wrap" data-astro-cid-hkbrpulz><hr class="footer-rule" data-astro-cid-hkbrpulz><div class="footer-cols" data-astro-cid-hkbrpulz><nav class="footer-links" data-astro-cid-hkbrpulz><div class="footer-group footer-group--social" data-astro-cid-hkbrpulz><a href="https://x.com/rafcespedes" target="_blank" rel="noopener" data-astro-cid-hkbrpulz>X/Twitter<svg class="ne-arrow" viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-hkbrpulz><path class="ne-shaft" d="M7.5 24.5L22.4 9.6" pathLength="1" data-astro-cid-hkbrpulz></path><path class="ne-head" d="M23.4 8.6H11.9" pathLength="1" data-astro-cid-hkbrpulz></path><path class="ne-head" d="M23.4 8.6V20.1" pathLength="1" data-astro-cid-hkbrpulz></path></svg></a><a href="https://www.linkedin.com/in/rafaelcespedes/" target="_blank" rel="noopener" data-astro-cid-hkbrpulz>LinkedIn<svg class="ne-arrow" viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-hkbrpulz><path class="ne-shaft" d="M7.5 24.5L22.4 9.6" pathLength="1" data-astro-cid-hkbrpulz></path><path class="ne-head" d="M23.4 8.6H11.9" pathLength="1" data-astro-cid-hkbrpulz></path><path class="ne-head" d="M23.4 8.6V20.1" pathLength="1" data-astro-cid-hkbrpulz></path></svg></a><a href="https://github.com/rafaelcespedes" target="_blank" rel="noopener" data-astro-cid-hkbrpulz>GitHub<svg class="ne-arrow" viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-hkbrpulz><path class="ne-shaft" d="M7.5 24.5L22.4 9.6" pathLength="1" data-astro-cid-hkbrpulz></path><path class="ne-head" d="M23.4 8.6H11.9" pathLength="1" data-astro-cid-hkbrpulz></path><path class="ne-head" d="M23.4 8.6V20.1" pathLength="1" data-astro-cid-hkbrpulz></path></svg></a></div><div class="footer-group footer-group--settings" data-astro-cid-hkbrpulz><button id="theme-toggle" class="footer-toggle" type="button" data-astro-cid-hkbrpulz><svg class="footer-ico theme-ico" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-hkbrpulz><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.125" data-astro-cid-hkbrpulz></circle><path d="M12 3.9 A8.1 8.1 0 0 0 12 20.1 Z" fill="currentColor" data-astro-cid-hkbrpulz></path></svg><span data-astro-cid-hkbrpulz>Theme <span data-theme-value data-astro-cid-hkbrpulz>light</span></span></button></div></nav><!-- Local time + weather orb: hidden here; on phones the script moves it up
+             beside the index. --><div class="footer-meta" data-astro-cid-hkbrpulz><div class="footer-clock" id="footer-clock" aria-label="Local time" data-astro-cid-hkbrpulz><span class="weather-orb" id="weather-orb" aria-hidden="true" data-astro-cid-hkbrpulz><span class="weather-orb__glint" data-astro-cid-hkbrpulz></span></span><span data-clock-time data-astro-cid-hkbrpulz></span></div></div></div><button type="button" class="footer-q" data-beam="footerbeam" aria-label="?">?<div data-beam-bloom aria-hidden="true"></div></button></footer><span id="page-end" hidden data-astro-cid-hkbrpulz></span></body></html>

@@ -1,0 +1,2126 @@
+.wrap[data-astro-cid-lcdefpme] {
+  max-width: var(--container-w, var(--container-default));
+  margin-left: auto;
+  margin-right: auto;
+  background: var(--bg);
+  border-left: 1px solid var(--hairline);
+  border-right: 1px solid var(--hairline);
+  padding-top: .4rem;
+  padding-bottom: 0;
+}
+
+@media (width >= 821px) {
+  .wrap[data-astro-cid-lcdefpme] {
+    padding-top: calc(44px + var(--wrap-pad) * 2 + .875rem);
+  }
+}
+
+.col-handle[data-astro-cid-lcdefpme] {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 15px;
+  z-index: 45;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: col-resize;
+}
+
+.col-handle--split[data-astro-cid-lcdefpme] {
+  left: calc(var(--split, .5) * 100%);
+  margin-left: -7px;
+}
+
+.col-handle--left[data-astro-cid-lcdefpme] {
+  left: calc(50% + var(--hx, 0px) - var(--container-w, var(--container-default)) / 2);
+  margin-left: -7px;
+}
+
+.col-handle--right[data-astro-cid-lcdefpme] {
+  left: calc(50% + var(--hx, 0px) + var(--container-w, var(--container-default)) / 2);
+  margin-left: -7px;
+}
+
+.col-handle[data-astro-cid-lcdefpme]:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  transform: translateX(-50%);
+  background: var(--accent);
+  opacity: 0;
+  transition: opacity .15s var(--ease);
+}
+
+.col-handle[data-astro-cid-lcdefpme]:hover:before, .col-handle[data-astro-cid-lcdefpme].is-dragging:before, .col-handle[data-astro-cid-lcdefpme].is-hint:before {
+  opacity: 1;
+}
+
+.col-handle__grip[data-astro-cid-lcdefpme] {
+  position: relative;
+  width: 5px;
+  height: 40px;
+  border-radius: 3px;
+  background: var(--bg);
+  opacity: 0;
+  transform: scaleY(.5);
+  transition: opacity .15s var(--ease), transform .15s var(--ease);
+  box-shadow: 0 0 0 1.5px var(--accent);
+}
+
+.col-handle[data-astro-cid-lcdefpme]:hover .col-handle__grip[data-astro-cid-lcdefpme], .col-handle[data-astro-cid-lcdefpme].is-dragging .col-handle__grip[data-astro-cid-lcdefpme], .col-handle[data-astro-cid-lcdefpme].is-hint .col-handle__grip[data-astro-cid-lcdefpme] {
+  opacity: 1;
+  transform: scaleY(1);
+}
+
+@media (width >= 840px) and (pointer: fine) {
+  .col-handle[data-astro-cid-lcdefpme] {
+    display: flex;
+  }
+}
+
+.col-handle--split[data-astro-cid-lcdefpme] {
+  display: none;
+}
+
+@media (width >= 821px) and (pointer: fine) {
+  .modal[data-astro-cid-lcdefpme] .col-handle--split[data-astro-cid-lcdefpme] {
+    display: flex;
+  }
+}
+
+.page-field[data-astro-cid-lcdefpme] {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--bg);
+}
+
+@media (width <= 820px) {
+  .wrap[data-astro-cid-lcdefpme] {
+    border-left: 0;
+    border-right: 0;
+  }
+}
+
+.mobile-meta[data-astro-cid-lcdefpme] {
+  display: none;
+}
+
+@media (width <= 820px) {
+  .mobile-meta[data-astro-cid-lcdefpme] {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: 1rem;
+    color: var(--fg);
+    margin-top: calc(var(--section-gap) * .8);
+  }
+
+  .mobile-meta[data-astro-cid-lcdefpme] .footer-clock[data-astro-cid-lcdefpme] {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .theme-mobile-toggle[data-astro-cid-lcdefpme] {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.9rem;
+    height: 1.9rem;
+    border: 0;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+    color: var(--fg-muted);
+  }
+
+  .theme-mobile-toggle[data-astro-cid-lcdefpme] .theme-icon[data-astro-cid-lcdefpme] {
+    width: 1.05rem;
+    height: 1.05rem;
+    display: block;
+  }
+}
+
+.fit[data-astro-cid-lcdefpme] {
+  font-family: var(--font-display);
+  font-size: var(--fit, 4rem);
+  line-height: .97;
+  letter-spacing: -.03em;
+  font-weight: 400;
+  white-space: nowrap;
+  color: var(--fg);
+  font-feature-settings: "ss04" 1;
+}
+
+@media (width >= 821px) {
+  .fit[data-astro-cid-lcdefpme] {
+    line-height: .96;
+  }
+}
+
+.hero[data-astro-cid-lcdefpme] {
+  border-top: 1px solid var(--hairline);
+  padding: calc(var(--section-gap) * .2) 0 0;
+}
+
+@media (width >= 821px) {
+  .hero[data-astro-cid-lcdefpme] {
+    border-top: 0;
+  }
+}
+
+.page-name[data-astro-cid-lcdefpme] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.hero__statement[data-astro-cid-lcdefpme] {
+  color: var(--fg);
+}
+
+.hero__statement[data-astro-cid-lcdefpme] .hl[data-astro-cid-lcdefpme] {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.hero__avatar[data-astro-cid-lcdefpme] {
+  display: inline-block;
+  height: .8em;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: clamp(6px, calc(var(--w-eff) * .0075), 12px);
+  vertical-align: -.04em;
+  margin-right: .16em;
+}
+
+@media (width >= 821px) {
+  .hero__avatar[data-astro-cid-lcdefpme] {
+    height: .765em;
+    vertical-align: -.043em;
+  }
+}
+
+.intro-filter[data-astro-cid-lcdefpme] {
+  border: 0;
+  background: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  font-kerning: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: color .2s;
+}
+
+@media (hover: hover) {
+  .intro-filter[data-astro-cid-lcdefpme]:hover {
+    animation: .55s ease-out forwards bio-pulse;
+  }
+}
+
+.bio-avatar[data-astro-cid-lcdefpme] {
+  height: 1.24em;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: .45em;
+}
+
+@media (width <= 820px) {
+  .bio-avatar[data-astro-cid-lcdefpme] {
+    height: 1.55em;
+    border-radius: 2px;
+  }
+}
+
+@media (width <= 820px) {
+  .hero__avatar[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+}
+
+@keyframes bio-pulse {
+  0% {
+    opacity: .75;
+  }
+
+  40% {
+    opacity: .5;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.hero__statement[data-astro-cid-lcdefpme] .hl[data-astro-cid-lcdefpme]:hover {
+  animation: .55s ease-out forwards bio-pulse;
+}
+
+.section[data-astro-cid-lcdefpme] {
+  border-top: 1px solid var(--hairline);
+  margin-top: calc(var(--section-gap) * .8);
+  padding: calc(var(--section-gap) * .2) 0 0;
+}
+
+.section__title[data-astro-cid-lcdefpme] {
+  color: var(--fg);
+  margin-bottom: .06em;
+}
+
+.title-folder[data-astro-cid-lcdefpme] {
+  display: none;
+  height: .62em;
+  width: auto;
+  margin-right: .28em;
+  vertical-align: .02em;
+  border-radius: 0;
+}
+
+.section__arrow[data-astro-cid-lcdefpme] {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -.18em;
+  opacity: .9;
+  margin-left: .02em;
+}
+
+.section__lede[data-astro-cid-lcdefpme] {
+  color: var(--fg-soft);
+  margin-bottom: .1em;
+}
+
+.lede-dim[data-astro-cid-lcdefpme] {
+  color: var(--fg-soft);
+}
+
+.index[data-astro-cid-lcdefpme] {
+  position: relative;
+  isolation: isolate;
+}
+
+.section[data-astro-cid-lcdefpme] {
+  --tree-indent: calc(var(--fit, 4rem) * .5);
+}
+
+.index-row[data-astro-cid-lcdefpme]:before {
+  display: none;
+}
+
+.index[data-astro-cid-lcdefpme]:before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: calc(var(--fit, 4rem) * .09);
+  bottom: calc(var(--fit, 4rem) * .12);
+  width: clamp(2px, calc(var(--w-eff) * .0052), 8px);
+  background: color-mix(in srgb, var(--fg) 30%, transparent);
+  pointer-events: none;
+}
+
+:root[data-theme="light"] .index[data-astro-cid-lcdefpme]:before {
+  background: color-mix(in srgb, var(--ink) 20%, transparent);
+}
+
+.index-row[data-astro-cid-lcdefpme]:before {
+  content: "";
+  position: absolute;
+  left: var(--tree-gap);
+  top: 0;
+  height: calc(50% + var(--tree-stroke) / 2);
+  width: var(--tree-branch);
+  border-left: var(--tree-stroke) solid var(--tree-color);
+  border-bottom: var(--tree-stroke) solid var(--tree-color);
+  border-bottom-left-radius: var(--tree-radius);
+  pointer-events: none;
+}
+
+.index-row[data-astro-cid-lcdefpme]:first-of-type:before {
+  top: var(--tree-trim);
+  height: calc(50% + var(--tree-stroke) / 2 - var(--tree-trim));
+}
+
+.idx-bar[data-astro-cid-lcdefpme] {
+  position: absolute;
+  left: var(--tree-indent);
+  right: 0;
+  top: 0;
+  height: 0;
+  background: var(--hl);
+  border-radius: var(--idx-radius);
+  opacity: 0;
+  z-index: -1;
+  pointer-events: none;
+  transition: opacity .28s;
+}
+
+.idx-cap[data-astro-cid-lcdefpme] {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 0;
+  width: 4.2em;
+  max-width: 40%;
+  background: linear-gradient(to right, transparent 0%, var(--hl) 45%, var(--hl) 100%);
+  border-radius: 0 var(--idx-radius) var(--idx-radius) 0;
+  opacity: 0;
+  z-index: 2;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  transition: opacity .28s;
+}
+
+.cap-arrow[data-astro-cid-lcdefpme] {
+  width: 1em;
+  height: 1em;
+  color: var(--hl-ink);
+  margin-right: .35em;
+}
+
+:root[data-theme="light"] .idx-cap[data-astro-cid-lcdefpme] {
+  background: linear-gradient(to right, color-mix(in srgb, var(--ink) 0%, transparent) 0%, var(--hl) 45%, var(--hl) 100%);
+}
+
+.idx-bar[data-astro-cid-lcdefpme].is-sliding, .idx-cap[data-astro-cid-lcdefpme].is-sliding {
+  transition: transform .34s cubic-bezier(.22, .61, .36, 1), height .34s cubic-bezier(.22, .61, .36, 1), opacity .28s;
+}
+
+.index-row[data-astro-cid-lcdefpme] {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-left: var(--tree-indent);
+  clip-path: inset(-40% 0);
+  transition: color .2s, padding .2s, opacity .3s;
+}
+
+#lab-index[data-astro-cid-lcdefpme] .index-row[data-astro-cid-lcdefpme] {
+  color: var(--fg-dim);
+}
+
+#lab-index[data-astro-cid-lcdefpme] .index-row--live[data-astro-cid-lcdefpme], #lab-index[data-astro-cid-lcdefpme] .index-row[data-astro-cid-lcdefpme][data-locked] {
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.index-row--disabled[data-astro-cid-lcdefpme] {
+  cursor: default;
+}
+
+.idx-bar[data-astro-cid-lcdefpme], .idx-cap[data-astro-cid-lcdefpme] {
+  display: none;
+}
+
+.index-row[data-astro-cid-lcdefpme].is-active, #lab-index[data-astro-cid-lcdefpme] .index-row[data-astro-cid-lcdefpme].is-active {
+  padding-left: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .index-row__text[data-astro-cid-lcdefpme] {
+    transition: opacity .35s cubic-bezier(.4, 0, .2, 1);
+  }
+
+  .index-row[data-astro-cid-lcdefpme][data-trail] .index-row__text[data-astro-cid-lcdefpme] {
+    transition-duration: 1.1s;
+  }
+
+  .index[data-astro-cid-lcdefpme]:has(.index-row[data-hot]) .index-row[data-astro-cid-lcdefpme]:not([data-hot]) .index-row__text[data-astro-cid-lcdefpme] {
+    opacity: .4;
+  }
+
+  .index-row[data-astro-cid-lcdefpme][data-hot] .index-row__text[data-astro-cid-lcdefpme] {
+    opacity: 1;
+    transition-duration: 0s;
+  }
+
+  .index-row__num[data-astro-cid-lcdefpme] {
+    transition: opacity 1.8s cubic-bezier(.4, 0, .2, 1);
+  }
+
+  .index-row[data-astro-cid-lcdefpme][data-hot] .index-row__num[data-astro-cid-lcdefpme] {
+    opacity: 1;
+    transition-duration: 0s;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: reduce) {
+  .index-row__text[data-astro-cid-lcdefpme], .index-row[data-astro-cid-lcdefpme][data-trail] .index-row__text[data-astro-cid-lcdefpme], .index-row__num[data-astro-cid-lcdefpme] {
+    transition-duration: .3s;
+  }
+}
+
+@keyframes filter-appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.index-row[data-astro-cid-lcdefpme].if-appearing {
+  animation: filter-appear .3s var(--ease) .45s both;
+}
+
+.index-row[data-astro-cid-lcdefpme].is-hidden {
+  display: none;
+}
+
+.index-row[data-astro-cid-lcdefpme].is-collapsed {
+  display: none;
+}
+
+@keyframes row-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-.3em);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.index-row[data-astro-cid-lcdefpme].is-dropping {
+  animation: .42s cubic-bezier(.22, .61, .36, 1) both row-drop;
+}
+
+.index-row[data-astro-cid-lcdefpme].is-lifting {
+  animation: .42s cubic-bezier(.22, .61, .36, 1) reverse both row-drop;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .index-row[data-astro-cid-lcdefpme].is-dropping, .index-row[data-astro-cid-lcdefpme].is-lifting {
+    animation: none;
+  }
+}
+
+.index-more[data-astro-cid-lcdefpme] {
+  display: block;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-left: var(--tree-indent);
+  text-align: left;
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.index-more[data-astro-cid-lcdefpme]:hover {
+  animation: .55s ease-out forwards bio-pulse;
+}
+
+.index-more--link[data-astro-cid-lcdefpme] {
+  width: fit-content;
+}
+
+.index-row__text[data-astro-cid-lcdefpme] {
+  display: inline;
+}
+
+.cat-chip[data-astro-cid-lcdefpme] {
+  display: inline-flex;
+  align-items: center;
+  height: calc(var(--fit, 4rem) * .54 + 2px);
+  font-size: calc(var(--fit, 4rem) * .25);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  line-height: 1;
+  padding: 0 calc(.67em + 2px);
+  margin-right: .32em;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: var(--fg);
+  vertical-align: calc(var(--fit, 4rem) * .243);
+  white-space: nowrap;
+}
+
+.cat-chip__t[data-astro-cid-lcdefpme] {
+  display: block;
+  text-box: trim-both cap alphabetic;
+}
+
+.cat-chip--lock[data-astro-cid-lcdefpme] {
+  width: calc(var(--fit, 4rem) * .54 + 2px);
+  padding: 0;
+  justify-content: center;
+}
+
+.cat-chip--lock[data-astro-cid-lcdefpme]:before {
+  content: "​";
+  text-box: trim-both cap alphabetic;
+}
+
+.cat-chip--lock[data-astro-cid-lcdefpme] .lock[data-astro-cid-lcdefpme] {
+  width: 55%;
+  height: 55%;
+  margin: 0;
+}
+
+@media (width <= 820px) {
+  .cat-chip[data-astro-cid-lcdefpme] {
+    height: calc(var(--fit, 4rem) * .78);
+    font-size: calc(var(--fit, 4rem) * .43);
+    padding: 0 .67em;
+    vertical-align: calc(var(--fit, 4rem) * .22);
+  }
+
+  .cat-chip--lock[data-astro-cid-lcdefpme] {
+    width: calc(var(--fit, 4rem) * .78);
+    padding: 0;
+  }
+}
+
+.index-row__num[data-astro-cid-lcdefpme] {
+  display: inline;
+  font-family: var(--font-mono);
+  font-size: .25em;
+  vertical-align: 2.07em;
+  line-height: 1;
+  margin-left: .4em;
+  opacity: .7;
+  letter-spacing: 0;
+}
+
+.lock[data-astro-cid-lcdefpme] {
+  width: .72em;
+  height: .72em;
+  display: inline-block;
+  vertical-align: baseline;
+  margin-right: .14em;
+}
+
+.filter-scrim[data-astro-cid-lcdefpme] {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: -80px;
+  height: var(--fade-h);
+  padding-bottom: 80px;
+  z-index: 40;
+  pointer-events: none;
+  background: var(--bg);
+  -webkit-mask-image: var(--fade-mask);
+  mask-image: var(--fade-mask);
+  transition: opacity .4s;
+}
+
+@media (width >= 821px) {
+  .filter-scrim[data-astro-cid-lcdefpme] {
+    height: 182px;
+    bottom: -56px;
+    padding-bottom: 56px;
+    left: calc(50% + var(--hx, 0px) - var(--sb-comp, 0px) / 2);
+    right: auto;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: var(--container-w, var(--container-default));
+  }
+}
+
+.floating[data-astro-cid-lcdefpme] {
+  position: fixed;
+  left: calc(50% + var(--hx, 0px) - var(--sb-comp, 0px) / 2);
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: var(--container-w, var(--container-default));
+  bottom: clamp(1rem, 3vh, 2.25rem);
+  height: 0;
+  z-index: 50;
+  pointer-events: none;
+  transition: opacity .4s var(--ease) .3s;
+}
+
+html.loaded .floating[data-astro-cid-lcdefpme] {
+  transform-origin: 50% 100%;
+  animation: floating-rise .75s var(--ease) backwards;
+}
+
+html.loaded.vt-arrive .floating[data-astro-cid-lcdefpme] {
+  animation: none;
+}
+
+@keyframes floating-rise {
+  from {
+    transform: translateX(-50%) translateY(8rem) scale(.9);
+  }
+
+  to {
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+}
+
+.floating[data-astro-cid-lcdefpme].rise-again {
+  animation: floating-rise .75s var(--ease) .3s backwards;
+  transition: none;
+}
+
+.dock-left[data-astro-cid-lcdefpme], .bio[data-astro-cid-lcdefpme], .theme-nav-toggle[data-astro-cid-lcdefpme] {
+  pointer-events: auto;
+}
+
+.dock-left[data-astro-cid-lcdefpme] {
+  position: absolute;
+  bottom: 0;
+  left: clamp(1rem, 3vh, 2.25rem);
+  transform: translateX(var(--undock-x, calc(min(50vw, var(--container-w, var(--container-default)) / 2) - clamp(1rem, 3vh, 2.25rem) - 50%)));
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  transition: transform .5s var(--ease) .22s;
+}
+
+.floating[data-astro-cid-lcdefpme].is-resizing [data-astro-cid-lcdefpme]:is(.dock-left, .bio) {
+  transition: none !important;
+}
+
+.floating[data-astro-cid-lcdefpme].is-scrolled .dock-left[data-astro-cid-lcdefpme] {
+  transform: translateX(var(--filter-dock-x, 0));
+  transition: transform .5s var(--ease);
+}
+
+@media (width <= 820px) {
+  .dock-left[data-astro-cid-lcdefpme] {
+    gap: 8px;
+  }
+}
+
+.dock-theme[data-astro-cid-lcdefpme] {
+  display: none;
+}
+
+@media (width <= 820px) {
+  .dock-theme[data-astro-cid-lcdefpme] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    padding: 0;
+    border-radius: 13px;
+    cursor: pointer;
+    background: color-mix(in srgb, var(--glass) 70%, transparent);
+    backdrop-filter: blur(30px) saturate(1.5);
+    -webkit-backdrop-filter: blur(30px) saturate(1.5);
+    color: var(--glass-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .dock-theme[data-astro-cid-lcdefpme] .theme-icon[data-astro-cid-lcdefpme] {
+    width: .9315rem;
+    height: .9315rem;
+    display: block;
+  }
+
+  .floating[data-astro-cid-lcdefpme].is-scrolled .dock-theme[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+}
+
+.filter-caret[data-astro-cid-lcdefpme] {
+  display: none;
+}
+
+.filter-opt[data-astro-cid-lcdefpme], .filter-opt__in[data-astro-cid-lcdefpme] {
+  display: contents;
+}
+
+@media (width >= 821px) {
+  .filter-caret[data-astro-cid-lcdefpme] {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 6px 0 .4em;
+    color: var(--glass-ink);
+    transition: padding .4s cubic-bezier(.22, .61, .36, 1);
+  }
+
+  .filter[data-astro-cid-lcdefpme]:hover .filter-caret[data-astro-cid-lcdefpme], .filter[data-astro-cid-lcdefpme]:has(:focus-visible) .filter-caret[data-astro-cid-lcdefpme] {
+    padding-right: .55em;
+  }
+
+  .filter-caret[data-astro-cid-lcdefpme] svg[data-astro-cid-lcdefpme] {
+    height: 12px;
+    width: 5.14286px;
+    display: block;
+  }
+
+  .filter-caret[data-astro-cid-lcdefpme] svg[data-astro-cid-lcdefpme] {
+    overflow: visible;
+  }
+
+  .caret-leg[data-astro-cid-lcdefpme] {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform .3s cubic-bezier(.65, 0, .35, 1);
+  }
+
+  .caret-a[data-astro-cid-lcdefpme] {
+    transform: rotate(-33.69deg);
+  }
+
+  .caret-b[data-astro-cid-lcdefpme] {
+    transform: rotate(33.69deg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .caret-leg[data-astro-cid-lcdefpme] {
+      transition: none;
+    }
+  }
+
+  .filter-opt[data-astro-cid-lcdefpme] {
+    display: grid;
+    grid-template-columns: 0fr;
+    transition: grid-template-columns .4s cubic-bezier(.22, .61, .36, 1);
+  }
+
+  .filter-opt__in[data-astro-cid-lcdefpme] {
+    display: flex;
+    min-width: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity .25s var(--ease);
+  }
+
+  .filter[data-astro-cid-lcdefpme]:hover .filter-opt[data-astro-cid-lcdefpme], .filter[data-astro-cid-lcdefpme]:has(:focus-visible) .filter-opt[data-astro-cid-lcdefpme], .filter-opt[data-astro-cid-lcdefpme]:has(.is-active) {
+    grid-template-columns: 1fr;
+  }
+
+  .filter[data-astro-cid-lcdefpme]:hover .filter-opt__in[data-astro-cid-lcdefpme], .filter[data-astro-cid-lcdefpme]:has(:focus-visible) .filter-opt__in[data-astro-cid-lcdefpme], .filter-opt[data-astro-cid-lcdefpme]:has(.is-active) .filter-opt__in[data-astro-cid-lcdefpme] {
+    opacity: 1;
+    transition-delay: 80ms;
+  }
+
+  .filter[data-astro-cid-lcdefpme]:hover .caret-a[data-astro-cid-lcdefpme], .filter[data-astro-cid-lcdefpme]:has(:focus-visible) .caret-a[data-astro-cid-lcdefpme] {
+    transform: rotate(33.69deg);
+  }
+
+  .filter[data-astro-cid-lcdefpme]:hover .caret-b[data-astro-cid-lcdefpme], .filter[data-astro-cid-lcdefpme]:has(:focus-visible) .caret-b[data-astro-cid-lcdefpme] {
+    transform: rotate(-33.69deg);
+  }
+}
+
+.bio[data-astro-cid-lcdefpme] {
+  position: absolute;
+  bottom: 0;
+  left: var(--bio-dock-left, auto);
+  display: inline-flex;
+  align-items: center;
+  height: 56px;
+  padding: 0 1.4em;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--glass) 70%, transparent);
+  backdrop-filter: blur(30px) saturate(1.5);
+  -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  color: var(--glass-ink);
+  font-family: var(--font-text);
+  font-kerning: none;
+  font-size: .99rem;
+  opacity: 0;
+  transform: translateY(24px) scale(.9);
+  pointer-events: none;
+  transition: opacity .18s ease, transform .5s var(--ease), background .25s var(--ease);
+}
+
+.floating[data-astro-cid-lcdefpme].is-scrolled .bio[data-astro-cid-lcdefpme] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+  transition: opacity .5s ease .28s, transform .5s var(--ease) .28s, background .25s var(--ease);
+}
+
+@media (hover: hover) {
+  .bio[data-astro-cid-lcdefpme]:hover {
+    background: var(--glass-pill);
+  }
+}
+
+:root[data-theme="light"] .bio[data-astro-cid-lcdefpme]:hover {
+  background: var(--glass-pill);
+}
+
+html.has-modal .floating[data-astro-cid-lcdefpme], html.has-modal .filter-scrim[data-astro-cid-lcdefpme] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+html.has-modal .floating[data-astro-cid-lcdefpme] {
+  transition: opacity .2s var(--ease);
+}
+
+@media (width >= 821px) {
+  .floating[data-astro-cid-lcdefpme] {
+    top: var(--wrap-pad);
+    bottom: auto;
+    transform-origin: 50% 0;
+  }
+
+  html.loaded .floating[data-astro-cid-lcdefpme] {
+    animation: floating-rise-top .75s var(--ease) backwards;
+  }
+
+  html.loaded.vt-arrive .floating[data-astro-cid-lcdefpme] {
+    animation: none;
+  }
+
+  .floating[data-astro-cid-lcdefpme].rise-again {
+    animation: floating-rise-top .75s var(--ease) .3s backwards;
+  }
+
+  .dock-left[data-astro-cid-lcdefpme] {
+    top: 0;
+    bottom: auto;
+    left: calc(var(--wrap-pad) + 1px);
+    transform: none;
+    transition: none;
+  }
+
+  .floating[data-astro-cid-lcdefpme].is-scrolled .dock-left[data-astro-cid-lcdefpme] {
+    transform: none;
+  }
+
+  .theme-nav-toggle[data-astro-cid-lcdefpme] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    right: calc(var(--wrap-pad) + 1px);
+    width: 44px;
+    height: 44px;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 16px;
+    background: color-mix(in srgb, var(--glass) 70%, transparent);
+    backdrop-filter: blur(30px) saturate(1.5);
+    -webkit-backdrop-filter: blur(30px) saturate(1.5);
+    color: var(--glass-ink);
+    transition: background var(--hov) var(--ease);
+  }
+
+  .bio[data-astro-cid-lcdefpme] {
+    top: 0;
+    bottom: auto;
+    left: auto;
+    right: calc(var(--wrap-pad) + 1px + 44px + 16px);
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    transition: background var(--hov) var(--ease);
+  }
+
+  .floating[data-astro-cid-lcdefpme].is-scrolled .bio[data-astro-cid-lcdefpme] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .filter-scrim[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+}
+
+@media (width <= 820px) {
+  .theme-nav-toggle[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+}
+
+.theme-nav-toggle[data-astro-cid-lcdefpme] .theme-icon[data-astro-cid-lcdefpme] {
+  width: .9315rem;
+  height: .9315rem;
+  display: block;
+}
+
+@media (hover: hover) and (width >= 821px) {
+  .theme-nav-toggle[data-astro-cid-lcdefpme]:hover {
+    background: var(--glass-pill);
+  }
+}
+
+:root[data-theme="light"] .theme-nav-toggle[data-astro-cid-lcdefpme]:hover {
+  background: var(--glass-pill);
+}
+
+:root[data-theme="light"] .theme-icon[data-astro-cid-lcdefpme] {
+  transform: scaleX(-1);
+}
+
+@media (width >= 821px) {
+  .bio[data-astro-cid-lcdefpme] {
+    font-size: .875rem;
+    padding: 0 1.156em;
+  }
+
+  .filter-btn[data-astro-cid-lcdefpme] {
+    font-size: .875rem;
+    padding: 0 .867em;
+    height: 32px;
+  }
+
+  .filter[data-astro-cid-lcdefpme], .bio[data-astro-cid-lcdefpme] {
+    height: 44px;
+  }
+
+  .hero__avatar[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+}
+
+.dock-logo[data-astro-cid-lcdefpme] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  aspect-ratio: 1;
+  flex: none;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.dock-logo[data-astro-cid-lcdefpme] img[data-astro-cid-lcdefpme] {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 13px;
+  display: block;
+}
+
+@media (width >= 821px) {
+  .dock-logo[data-astro-cid-lcdefpme] {
+    height: 44px;
+  }
+
+  .dock-logo[data-astro-cid-lcdefpme] img[data-astro-cid-lcdefpme] {
+    border-radius: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal.reveal--enter {
+    transform: translateY(26px);
+  }
+
+  .reveal.reveal--enter.in-view {
+    transform: none;
+    transition: opacity .8s var(--ease), transform .9s cubic-bezier(.16,1,.3,1);
+  }
+}
+
+@keyframes floating-rise-top {
+  from {
+    transform: translateX(-50%) translateY(14px);
+  }
+
+  to {
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.modal[data-astro-cid-lcdefpme] {
+  position: fixed;
+  inset: auto;
+  z-index: 100;
+  pointer-events: none;
+  visibility: hidden;
+  transition: inset 0s linear .6s, visibility 0s linear .6s;
+  transition-behavior: allow-discrete;
+}
+
+.modal[data-astro-cid-lcdefpme].is-open, .modal[data-astro-cid-lcdefpme].is-case {
+  inset: 0;
+  visibility: visible;
+  pointer-events: auto;
+  transition: none;
+}
+
+.modal__backdrop[data-astro-cid-lcdefpme] {
+  position: absolute;
+  inset: 0;
+  background: #0009;
+  opacity: 0;
+  transition: opacity .45s var(--ease);
+}
+
+.modal[data-astro-cid-lcdefpme].is-open .modal__backdrop[data-astro-cid-lcdefpme], .modal[data-astro-cid-lcdefpme].is-case .modal__backdrop[data-astro-cid-lcdefpme] {
+  opacity: 1;
+}
+
+.cmodal[data-astro-cid-lcdefpme] {
+  position: absolute;
+  left: .4rem;
+  top: .4rem;
+  width: calc(var(--split, .5) * 100% - .6rem);
+  max-height: calc(100vh - .8rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: var(--card-r);
+  transform: translateX(calc(-100% - 1rem));
+  transition: transform .55s var(--ease);
+  will-change: transform;
+}
+
+.modal[data-astro-cid-lcdefpme].is-open .cmodal[data-astro-cid-lcdefpme] {
+  transform: translateX(0);
+}
+
+.cmodal__inner[data-astro-cid-lcdefpme] {
+  display: contents;
+}
+
+.carousel[data-astro-cid-lcdefpme] {
+  position: relative;
+  padding: clamp(.75rem, 1.5vw, 1.25rem);
+}
+
+.carousel__track[data-astro-cid-lcdefpme] {
+  position: relative;
+  width: 100%;
+}
+
+.smodal[data-astro-cid-lcdefpme] {
+  position: absolute;
+  top: .4rem;
+  right: .4rem;
+  width: calc((1 - var(--split, .5)) * 100% - .6rem);
+  height: calc(100% - .8rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: var(--card-r);
+  transform: translateX(calc(100% + 1rem));
+  transition: transform .55s var(--ease);
+  will-change: transform;
+}
+
+.modal[data-astro-cid-lcdefpme].is-case .smodal[data-astro-cid-lcdefpme] {
+  transform: translateX(0);
+}
+
+.case__scroll[data-astro-cid-lcdefpme] {
+  flex: auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding-bottom: 3rem;
+}
+
+.cmodal[data-astro-cid-lcdefpme] .modal__bar[data-astro-cid-lcdefpme] {
+  padding-top: 0;
+}
+
+.modal__meta[data-astro-cid-lcdefpme] {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--fg-muted);
+  min-width: 0;
+}
+
+.modal__meta[data-astro-cid-lcdefpme] em[data-astro-cid-lcdefpme] {
+  font-style: italic;
+}
+
+.modal__meta[data-astro-cid-lcdefpme] [data-astro-cid-lcdefpme][data-c-title] {
+  color: var(--fg);
+}
+
+.modal__actions[data-astro-cid-lcdefpme] {
+  display: flex;
+  gap: .5rem;
+  flex-shrink: 0;
+}
+
+.case[data-astro-cid-lcdefpme] {
+  --gut: clamp(.625rem, 1.25vw, 1.125rem);
+  padding: var(--gut);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--gut);
+  row-gap: var(--gut);
+  align-items: start;
+  font-family: var(--font-serif);
+  font-weight: 300;
+}
+
+.case__head[data-astro-cid-lcdefpme] {
+  grid-column: 1;
+}
+
+@media (width >= 821px) {
+  .case__head[data-astro-cid-lcdefpme] {
+    align-self: stretch;
+  }
+
+  .case__head-in[data-astro-cid-lcdefpme] {
+    position: sticky;
+    top: var(--gut);
+  }
+}
+
+.case__title[data-astro-cid-lcdefpme] {
+  font-size: 1.17rem;
+  font-weight: 400;
+  margin-bottom: .3rem;
+}
+
+.case__year[data-astro-cid-lcdefpme] {
+  font-style: italic;
+  color: var(--fg-muted);
+}
+
+.case__meta[data-astro-cid-lcdefpme] {
+  color: var(--fg-muted);
+  margin-top: .25rem;
+}
+
+@media (width <= 820px) {
+  .case[data-astro-cid-lcdefpme] {
+    grid-template-columns: 1fr;
+  }
+
+  .case__head[data-astro-cid-lcdefpme] {
+    grid-column: 1;
+  }
+}
+
+@media (width <= 820px) {
+  .cmodal[data-astro-cid-lcdefpme] {
+    left: 0;
+    right: 0;
+    width: auto;
+    top: auto;
+    bottom: 0;
+    max-height: 80vh;
+    padding: .4rem;
+    background: var(--bg);
+    border: 0;
+    border-radius: var(--card-r) var(--card-r) 0 0;
+    overflow: visible;
+    box-shadow: 0 135px 0 var(--bg);
+    transform: translateY(calc(100% + 6rem));
+  }
+
+  .cmodal__inner[data-astro-cid-lcdefpme] {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--surface);
+    border-radius: var(--card-r);
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-open .cmodal[data-astro-cid-lcdefpme] {
+    transform: translateY(0);
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-open:not(.is-case) .modal__backdrop[data-astro-cid-lcdefpme] {
+    opacity: 0;
+  }
+
+  .smodal[data-astro-cid-lcdefpme] {
+    width: calc(100% - .8rem);
+    transform: translateY(calc(100% + 6rem));
+    box-shadow: 0 135px 0 var(--surface);
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-case .smodal[data-astro-cid-lcdefpme] {
+    transform: translateY(0);
+  }
+
+  .modal__meta[data-astro-cid-lcdefpme] {
+    line-height: normal;
+  }
+
+  html .modal__backdrop[data-astro-cid-lcdefpme], html .bio-overlay__backdrop[data-astro-cid-lcdefpme] {
+    background: var(--frame-bg, var(--bg));
+  }
+
+  html .cmodal[data-astro-cid-lcdefpme] {
+    padding: var(--g, .4rem);
+    background: var(--frame-bg, var(--bg));
+    border-radius: calc(var(--card-r) + var(--g, .4rem)) calc(var(--card-r) + var(--g, .4rem)) 0 0;
+    box-shadow: 0 135px 0 var(--frame-bg, var(--bg));
+  }
+
+  html .cmodal__inner[data-astro-cid-lcdefpme] {
+    background: var(--card-bg, var(--surface));
+    border-radius: var(--card-r);
+  }
+
+  html .smodal[data-astro-cid-lcdefpme], html .bio-panel[data-astro-cid-lcdefpme] {
+    top: var(--g, .4rem);
+    right: var(--g, .4rem);
+    width: calc(100% - 2 * var(--g, .4rem));
+    background: var(--card-bg, var(--surface));
+    box-shadow: 0 135px 0 var(--card-bg, var(--surface));
+  }
+
+  html .modal__bar--top[data-astro-cid-lcdefpme] {
+    background: var(--card-bg, var(--surface));
+  }
+}
+
+.bio-overlay[data-astro-cid-lcdefpme] {
+  position: fixed;
+  inset: auto;
+  z-index: 110;
+  pointer-events: none;
+  visibility: hidden;
+  transition: inset 0s linear .6s, visibility 0s linear .6s;
+  transition-behavior: allow-discrete;
+}
+
+.bio-overlay[data-astro-cid-lcdefpme].is-open {
+  inset: 0;
+  visibility: visible;
+  pointer-events: auto;
+  transition: none;
+}
+
+.bio-overlay__backdrop[data-astro-cid-lcdefpme] {
+  position: absolute;
+  inset: 0;
+  background: #0009;
+  opacity: 0;
+  transition: opacity .45s var(--ease);
+}
+
+.bio-overlay[data-astro-cid-lcdefpme].is-open .bio-overlay__backdrop[data-astro-cid-lcdefpme] {
+  opacity: 1;
+}
+
+@media (width <= 820px) {
+  .modal__backdrop[data-astro-cid-lcdefpme], .bio-overlay__backdrop[data-astro-cid-lcdefpme] {
+    background: var(--bg);
+  }
+}
+
+.bio-panel[data-astro-cid-lcdefpme] {
+  position: absolute;
+  top: .4rem;
+  right: .4rem;
+  width: min(880px, 94vw);
+  height: calc(100% - .8rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: var(--card-r);
+  transform: translateX(calc(100% + 1rem));
+  transition: transform .55s var(--ease);
+  will-change: transform;
+}
+
+.bio-overlay[data-astro-cid-lcdefpme].is-open .bio-panel[data-astro-cid-lcdefpme] {
+  transform: translateX(0);
+}
+
+@media (width <= 820px) {
+  .bio-panel[data-astro-cid-lcdefpme] {
+    width: calc(100% - .8rem);
+  }
+
+  .bio-panel[data-astro-cid-lcdefpme] {
+    transform: translateY(calc(100% + 6rem));
+  }
+
+  .bio-overlay[data-astro-cid-lcdefpme].is-open .bio-panel[data-astro-cid-lcdefpme] {
+    transform: translateY(0);
+  }
+
+  .cmodal[data-astro-cid-lcdefpme], .smodal[data-astro-cid-lcdefpme], .bio-panel[data-astro-cid-lcdefpme] {
+    transition: transform .42s cubic-bezier(.45, 0, .55, 1);
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-open .cmodal[data-astro-cid-lcdefpme], .modal[data-astro-cid-lcdefpme].is-case .smodal[data-astro-cid-lcdefpme], .bio-overlay[data-astro-cid-lcdefpme].is-open .bio-panel[data-astro-cid-lcdefpme] {
+    transition: transform .55s var(--ease);
+  }
+}
+
+@media (width >= 821px) {
+  .cmodal[data-astro-cid-lcdefpme], .smodal[data-astro-cid-lcdefpme], .bio-panel[data-astro-cid-lcdefpme] {
+    border: 0;
+  }
+}
+
+.case__scroll[data-astro-cid-lcdefpme] {
+  scrollbar-gutter: stable;
+}
+
+.biocv[data-astro-cid-lcdefpme] {
+  padding: clamp(.625rem, 1.25vw, 1.125rem);
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  column-gap: clamp(1rem, 2.5vw, 2.5rem);
+  row-gap: clamp(1.75rem, 4vh, 3rem);
+  align-items: start;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.02rem;
+  line-height: 1.4;
+  color: var(--fg);
+}
+
+.bio__label[data-astro-cid-lcdefpme] {
+  grid-column: 1;
+}
+
+.bio__content[data-astro-cid-lcdefpme] {
+  grid-column: 2;
+  font-weight: 300;
+}
+
+@media (width >= 821px) {
+  .bio__label[data-astro-cid-lcdefpme] {
+    align-self: stretch;
+  }
+
+  .bio__label-in[data-astro-cid-lcdefpme] {
+    position: sticky;
+    top: clamp(.625rem, 1.25vw, 1.125rem);
+  }
+}
+
+.biocv__rule[data-astro-cid-lcdefpme] {
+  grid-column: 1 / -1;
+  border: 0;
+  height: 1px;
+  background: var(--hairline);
+  margin: 0 0 calc(clamp(1.75rem, 4vh, 3rem) / -2);
+}
+
+.bio__label[data-astro-cid-lcdefpme] h3[data-astro-cid-lcdefpme] {
+  font-weight: 500;
+  font-size: 1.02rem;
+}
+
+.bio__name[data-astro-cid-lcdefpme] {
+  font-weight: 500;
+}
+
+.bio__label[data-astro-cid-lcdefpme] a[data-astro-cid-lcdefpme] {
+  display: inline-flex;
+  align-items: center;
+  color: var(--fg-muted);
+  transition: color var(--hov) var(--ease);
+}
+
+.bio__label[data-astro-cid-lcdefpme] a[data-astro-cid-lcdefpme]:hover {
+  color: var(--fg);
+}
+
+.bio__label-in[data-astro-cid-lcdefpme] > a[data-astro-cid-lcdefpme] {
+  display: flex;
+  width: fit-content;
+}
+
+.bio-ne[data-astro-cid-lcdefpme] {
+  width: .9em;
+  height: .9em;
+  margin-left: .04em;
+}
+
+.bio__links[data-astro-cid-lcdefpme] {
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.bio__portrait[data-astro-cid-lcdefpme] {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.bio__content[data-astro-cid-lcdefpme] p[data-astro-cid-lcdefpme] {
+  margin-bottom: .9rem;
+}
+
+.bio__content[data-astro-cid-lcdefpme] p[data-astro-cid-lcdefpme]:last-child {
+  margin-bottom: 0;
+}
+
+.bio__intro[data-astro-cid-lcdefpme] p[data-astro-cid-lcdefpme] {
+  font-family: var(--font-text);
+  font-weight: 400;
+  font-size: 1.53rem;
+  line-height: 1.25;
+  letter-spacing: 0;
+  font-kerning: none;
+  margin-bottom: 1.4rem;
+}
+
+.bio__dim[data-astro-cid-lcdefpme] {
+  color: var(--fg-muted);
+}
+
+.bio__subhead[data-astro-cid-lcdefpme] {
+  color: var(--fg);
+}
+
+.bio__cols[data-astro-cid-lcdefpme] .bio__subhead[data-astro-cid-lcdefpme] {
+  font-weight: 500;
+}
+
+.bio__job[data-astro-cid-lcdefpme] {
+  margin-bottom: 1.5rem;
+}
+
+.bio__job[data-astro-cid-lcdefpme]:last-child {
+  margin-bottom: 0;
+}
+
+.bio__content[data-astro-cid-lcdefpme] .bio__job-role[data-astro-cid-lcdefpme] {
+  margin-bottom: 0;
+}
+
+.bio__job-dates[data-astro-cid-lcdefpme] {
+  color: var(--fg-muted);
+  font-style: italic;
+  margin-bottom: .4rem;
+}
+
+.bio__row[data-astro-cid-lcdefpme] {
+  margin-bottom: .35rem;
+}
+
+.bio__recognition[data-astro-cid-lcdefpme] .bio__row[data-astro-cid-lcdefpme] {
+  margin-bottom: 0;
+}
+
+.bio__cols[data-astro-cid-lcdefpme] {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(1rem, 2vw, 2rem);
+}
+
+.bio__list[data-astro-cid-lcdefpme] {
+  list-style: none;
+}
+
+.bio__clients[data-astro-cid-lcdefpme] {
+  columns: 2;
+}
+
+@media (width <= 820px) {
+  .biocv[data-astro-cid-lcdefpme] {
+    grid-template-columns: 1fr;
+  }
+
+  .bio__label[data-astro-cid-lcdefpme], .bio__content[data-astro-cid-lcdefpme] {
+    grid-column: 1;
+  }
+
+  .bio__label[data-astro-cid-lcdefpme] {
+    color: var(--fg-muted);
+  }
+
+  .bio__name[data-astro-cid-lcdefpme] {
+    color: var(--fg);
+  }
+
+  .bio__cols[data-astro-cid-lcdefpme] {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 1rem;
+  }
+
+  .bio__label--intro[data-astro-cid-lcdefpme] .bio__label-in[data-astro-cid-lcdefpme] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1rem;
+    align-items: start;
+  }
+
+  .bio__label--intro[data-astro-cid-lcdefpme] .bio__name[data-astro-cid-lcdefpme] {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    font-family: var(--font-text);
+    font-weight: 400;
+    font-size: 1.28rem;
+    line-height: 1.25;
+    letter-spacing: 0;
+    font-kerning: none;
+  }
+
+  .bio__label--intro[data-astro-cid-lcdefpme] .bio__name[data-astro-cid-lcdefpme] span[data-astro-cid-lcdefpme] {
+    display: block;
+  }
+
+  .bio__label--intro[data-astro-cid-lcdefpme] .bio__label-in[data-astro-cid-lcdefpme] > a[data-astro-cid-lcdefpme], .bio__label--intro[data-astro-cid-lcdefpme] .bio__links[data-astro-cid-lcdefpme] {
+    grid-column: 2;
+  }
+}
+
+@media (width <= 820px) {
+  .floating[data-astro-cid-lcdefpme] {
+    bottom: clamp(.9rem, 2.7vh, 2.025rem);
+  }
+
+  .filter[data-astro-cid-lcdefpme] {
+    height: 48px;
+    border-radius: 13px;
+    padding: 0 5.33px;
+  }
+
+  .filter-btn[data-astro-cid-lcdefpme] {
+    font-size: .8125rem;
+    height: 37.35px;
+    padding: 0 .9em;
+  }
+
+  .filter-pill[data-astro-cid-lcdefpme] {
+    top: 5.33px;
+    bottom: 5.33px;
+    border-radius: 7.67px;
+  }
+
+  .bio[data-astro-cid-lcdefpme] {
+    height: 48px;
+    font-size: .8125rem;
+    padding: 0 1.35em;
+    border-radius: 13px;
+  }
+
+  .fit[data-astro-cid-lcdefpme] {
+    font-family: var(--font-text);
+    font-weight: 400;
+    letter-spacing: -.03em;
+  }
+
+  .page-field[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+
+  .index[data-astro-cid-lcdefpme]:before {
+    width: 2px;
+    left: 2px;
+  }
+
+  .section[data-astro-cid-lcdefpme] {
+    --tree-indent: calc(var(--fit, 4rem) * .437);
+  }
+
+  .index-row__num[data-astro-cid-lcdefpme] {
+    font-size: .338em;
+    vertical-align: 1.4em;
+  }
+
+  .case__title[data-astro-cid-lcdefpme] {
+    font-size: 1.04rem;
+  }
+
+  .pill-btn[data-astro-cid-lcdefpme] {
+    font-size: .83rem;
+  }
+
+  .biocv[data-astro-cid-lcdefpme] {
+    font-size: .92rem;
+  }
+
+  .bio__intro[data-astro-cid-lcdefpme] p[data-astro-cid-lcdefpme] {
+    font-size: 1.28rem;
+  }
+}
+
+@media (width >= 821px) {
+  html {
+    background: var(--frame-bg, var(--bg));
+  }
+
+  .page-field[data-astro-cid-lcdefpme] {
+    background: var(--frame-bg, var(--bg));
+  }
+
+  .wrap[data-astro-cid-lcdefpme] {
+    background: none;
+    padding: 0;
+  }
+
+  .hero-card[data-astro-cid-lcdefpme], .section[data-astro-cid-lcdefpme] {
+    --bg: var(--card-bg);
+    --cap-in: calc(var(--fit, 4rem) * .124);
+    --base-out: calc(var(--fit, 4rem) * .136);
+    --d: calc(var(--fit, 4rem) * .8);
+    background: var(--bg);
+    border-radius: var(--card-r);
+    padding: calc(var(--d) - var(--cap-in)) var(--m) calc(var(--d) - var(--base-out));
+  }
+
+  .hero-card[data-astro-cid-lcdefpme] {
+    padding-top: calc(var(--m) * 2 + 44px);
+  }
+
+  .hero[data-astro-cid-lcdefpme] {
+    padding-top: 0;
+    margin-top: calc(var(--d) - 24px - var(--cap-in));
+  }
+
+  .section__lede[data-astro-cid-lcdefpme] {
+    margin-bottom: calc(var(--fit, 4rem) * .3);
+  }
+
+  .section[data-astro-cid-lcdefpme] {
+    border-top: 0;
+    margin-top: var(--g);
+  }
+
+  main[data-astro-cid-lcdefpme].wrap > .section[data-astro-cid-lcdefpme]:last-of-type {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .dock-left[data-astro-cid-lcdefpme] {
+    left: var(--wrap-pad);
+  }
+
+  .theme-nav-toggle[data-astro-cid-lcdefpme] {
+    right: var(--wrap-pad);
+  }
+
+  .bio[data-astro-cid-lcdefpme] {
+    right: calc(var(--wrap-pad) + 44px + 16px);
+  }
+}
+
+@media (width <= 820px) {
+  html {
+    background: var(--frame-bg, var(--bg));
+  }
+
+  .wrap[data-astro-cid-lcdefpme] {
+    background: none;
+    padding: var(--g) var(--g) 0;
+  }
+
+  .hero-card[data-astro-cid-lcdefpme], .section[data-astro-cid-lcdefpme] {
+    --bg: var(--card-bg);
+    --cap-in: calc(var(--fit, 4rem) * .124);
+    --base-out: calc(var(--fit, 4rem) * .136);
+    --d: calc(var(--fit, 4rem) * .8);
+    background: var(--bg);
+    border-radius: var(--card-r);
+    padding: calc(var(--d) - var(--cap-in)) var(--m) calc(var(--d) - var(--base-out));
+  }
+
+  .hero-card[data-astro-cid-lcdefpme] {
+    padding-top: var(--m);
+    overflow: clip;
+  }
+
+  .hero[data-astro-cid-lcdefpme] {
+    border-top: 0;
+    padding-top: 0;
+    margin-top: calc(var(--d) - 24px - var(--cap-in));
+  }
+
+  .section[data-astro-cid-lcdefpme] {
+    border-top: 0;
+    margin-top: var(--g);
+  }
+
+  main[data-astro-cid-lcdefpme].wrap > .section[data-astro-cid-lcdefpme]:last-of-type {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .section__lede[data-astro-cid-lcdefpme] {
+    margin-bottom: calc(var(--fit, 4rem) * .3);
+  }
+
+  .filter-scrim[data-astro-cid-lcdefpme] {
+    background: var(--frame-bg, var(--bg));
+  }
+}
+
+@media (width >= 821px) {
+  html.split .wrap[data-astro-cid-lcdefpme], html.split .site-footer {
+    position: relative;
+    left: var(--hx, 0px);
+  }
+
+  html.split :is(.frame-handle, .col-handle:not(.col-handle--split)) {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-split {
+    inset: 0;
+    visibility: visible;
+    pointer-events: none;
+    transition: none;
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-split .modal__backdrop[data-astro-cid-lcdefpme], .modal[data-astro-cid-lcdefpme].is-split .cmodal[data-astro-cid-lcdefpme], .modal[data-astro-cid-lcdefpme].is-split .col-handle--split[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-split .smodal[data-astro-cid-lcdefpme] {
+    position: fixed;
+    top: var(--frame-m, 24px);
+    bottom: var(--frame-m, 24px);
+    right: auto;
+    height: auto;
+    left: var(--case-x, 50%);
+    width: var(--case-w, 50%);
+    background: none;
+    --m: var(--case-m, 24px);
+    --fit: var(--case-fit, 52px);
+    pointer-events: auto;
+    transform: translateX(calc(100vw - var(--case-x, 50%) + 1px));
+    transition: transform .55s var(--ease);
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-split.is-case .smodal[data-astro-cid-lcdefpme] {
+    transform: none;
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-split .case__scroll[data-astro-cid-lcdefpme] {
+    overscroll-behavior: contain;
+    transition: opacity .18s var(--ease);
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-split .case__scroll[data-astro-cid-lcdefpme].is-swapping {
+    opacity: 0;
+  }
+
+  .split-seam[data-astro-cid-lcdefpme] {
+    display: none;
+  }
+}
+
+@media (width >= 821px) and (pointer: fine) {
+  .modal[data-astro-cid-lcdefpme].is-split .split-seam[data-astro-cid-lcdefpme] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    z-index: 3;
+    pointer-events: none;
+    top: var(--frame-m, 24px);
+    bottom: var(--frame-m, 24px);
+    left: calc(var(--case-x, 50%) - 24px);
+    width: 24px;
+    opacity: 0;
+    transition: opacity .2s var(--ease);
+  }
+
+  .modal[data-astro-cid-lcdefpme].is-split.is-case .split-seam[data-astro-cid-lcdefpme] {
+    opacity: 1;
+    transition: opacity .4s var(--ease) .3s;
+  }
+
+  .split-seam[data-astro-cid-lcdefpme]:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    transform: translateX(-50%) scaleY(.6);
+    background: var(--fg);
+    opacity: 0;
+    transition: opacity .15s var(--ease), transform .25s var(--ease);
+  }
+
+  .split-seam[data-astro-cid-lcdefpme]:has(.split-seam__hit:hover):before, .split-seam[data-astro-cid-lcdefpme].is-dragging:before {
+    opacity: 1;
+    transform: translateX(-50%);
+  }
+
+  .split-seam__hit[data-astro-cid-lcdefpme] {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 88px;
+    pointer-events: auto;
+    cursor: col-resize;
+  }
+
+  .split-seam__grip[data-astro-cid-lcdefpme] {
+    width: 5px;
+    height: 40px;
+    border-radius: 3px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--fg);
+  }
+}
+
+.smodal[data-astro-cid-lcdefpme] {
+  container-type: inline-size;
+  --case-serif: var(--font-read);
+}
+
+.smodal[data-astro-cid-lcdefpme] .modal__bar--top[data-astro-cid-lcdefpme] {
+  position: absolute;
+  top: var(--m, 24px);
+  right: var(--m, 24px);
+  z-index: 3;
+  padding: 0;
+  background: none;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.smodal[data-astro-cid-lcdefpme] .modal__bar--top[data-astro-cid-lcdefpme]:after {
+  content: none;
+}
+
+.smodal[data-astro-cid-lcdefpme] .modal__num[data-astro-cid-lcdefpme] {
+  display: none;
+}
+
+.smodal[data-astro-cid-lcdefpme] [data-astro-cid-lcdefpme][data-close-case] {
+  pointer-events: auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--glass) 70%, transparent);
+  backdrop-filter: blur(30px) saturate(1.5);
+  -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  color: var(--glass-ink);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__scroll[data-astro-cid-lcdefpme] {
+  padding-bottom: 0;
+  scrollbar-width: none;
+  scrollbar-gutter: auto;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__scroll[data-astro-cid-lcdefpme]::-webkit-scrollbar {
+  display: none;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case[data-astro-cid-lcdefpme] {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--g, 8px);
+  padding: 0;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__head[data-astro-cid-lcdefpme], .smodal[data-astro-cid-lcdefpme] :is(.case__text, .case__text2col-col, .case__figrow-text, .case__next) {
+  --bg: var(--card-bg);
+  background: var(--bg);
+  border-radius: var(--card-r);
+  padding: var(--m, 24px);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__head-in[data-astro-cid-lcdefpme] {
+  position: static;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__head[data-astro-cid-lcdefpme] {
+  padding-top: max(8px, calc(var(--m, 24px) + 22px - var(--case-fit, var(--fit, 4rem)) * .474));
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__title[data-astro-cid-lcdefpme], .smodal[data-astro-cid-lcdefpme] .case__year[data-astro-cid-lcdefpme] {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--case-fit, var(--fit, 4rem));
+  line-height: .96;
+  letter-spacing: -.03em;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__title[data-astro-cid-lcdefpme] {
+  color: var(--fg);
+  margin: 0;
+  padding-right: 56px;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__year[data-astro-cid-lcdefpme] {
+  color: var(--fg-soft);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0;
+  margin-top: calc(var(--case-fit, var(--fit, 4rem)) * .9);
+  font-family: var(--font-display);
+  font-size: .875rem;
+  line-height: 1.3;
+  color: var(--fg);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] :is(.case__mk, .case__mv, p:not(:has(.case__mk))) {
+  padding-block: .55em;
+  border-top: 1px solid var(--hairline);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] .case__mk {
+  padding-right: 1.5rem;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] p:last-child > *, .smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] p:last-child:not(:has(.case__mk)) {
+  padding-bottom: 0;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] p {
+  display: contents;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] p:not(:has(.case__mk)) {
+  display: block;
+  grid-column: 1 / -1;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__meta[data-astro-cid-lcdefpme] .case__mk {
+  color: var(--fg-muted);
+}
+
+.smodal[data-astro-cid-lcdefpme] :is(.case__text, .case__text2col-col, .case__figrow-text) {
+  font-family: var(--case-serif);
+  font-weight: 400;
+  font-size: var(--read);
+  line-height: 1.4;
+  color: var(--fg);
+}
+
+.smodal[data-astro-cid-lcdefpme] :is(.case__text, .case__text2col-col, .case__figrow-text) p:not(:last-child) {
+  margin-bottom: 1.1em;
+}
+
+.smodal[data-astro-cid-lcdefpme] :is(.case__text, .case__text2col-col, .case__figrow-text) p {
+  max-width: 34em;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: calc(var(--case-fit, var(--fit, 4rem)) * .5);
+  line-height: 1;
+  letter-spacing: -.02em;
+  color: var(--fg);
+  margin: 0 0 calc(var(--m, 24px) * .75);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__heading i {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--fg-soft);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__rule {
+  display: none;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__section {
+  margin-top: 0;
+}
+
+.smodal[data-astro-cid-lcdefpme] :is(.case__fig, .case__slideshow, .case__figrow-media) {
+  margin: 0;
+  border-radius: var(--card-r);
+  overflow: hidden;
+  background: var(--card-bg);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__figrow-media img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__grid-imgs {
+  gap: var(--g, 8px);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__grid-imgs > :is(img, video) {
+  border-radius: var(--card-r);
+}
+
+.smodal[data-astro-cid-lcdefpme] :is(.case__figrow, .case__text2col) {
+  gap: var(--g, 8px);
+  align-items: stretch;
+}
+
+@container (width <= 560px) {
+  .smodal[data-astro-cid-lcdefpme] :is(.case__figrow, .case__text2col) {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width <= 820px) {
+  .smodal[data-astro-cid-lcdefpme] [data-astro-cid-lcdefpme][data-close-case] {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+  }
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__next {
+  display: block;
+  color: var(--fg);
+  text-decoration: none;
+  font-family: var(--font-display);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__next-k {
+  display: block;
+  font-size: .875rem;
+  color: var(--fg-muted);
+  margin-bottom: calc(var(--case-fit, var(--fit, 4rem)) * .6);
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__next-t {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .3em;
+  font-size: var(--case-fit, var(--fit, 4rem));
+  line-height: .96;
+  letter-spacing: -.03em;
+}
+
+.smodal[data-astro-cid-lcdefpme] .case__next-t svg {
+  flex: none;
+  width: .66em;
+  height: .66em;
+  margin-top: -.04em;
+  transition: transform .25s var(--ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .smodal[data-astro-cid-lcdefpme] .case__next:hover .case__next-t svg {
+    transform: translateX(.12em);
+  }
+}
+
+@media (width <= 820px) {
+  .modal[data-astro-cid-lcdefpme] .smodal[data-astro-cid-lcdefpme] {
+    background: var(--frame-bg, var(--bg));
+    box-shadow: 0 135px 0 var(--frame-bg, var(--bg));
+  }
+}

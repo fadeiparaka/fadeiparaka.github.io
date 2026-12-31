@@ -1,0 +1,74 @@
+/* Homepage ⇄ /lab: the page changes, the bar stays.
+   Both pages import this file, which opts them into the browser's
+   cross-page view transitions. Pieces of the bar that exist on both pages
+   share a view-transition-name, so they hold still while the page turns:
+     dock-avatar / dock-theme / dock-filter : on both, in the same spots
+     dock-about / filters-when : each page's own (About fades, the date unfolds)
+   The rest fades out and in, and /lab's pieces then rise from the bottom one
+   after another, the site's own entrance (src/scripts/entrance.ts).
+   Until Dec 23 2026 the LAB heading and its lines also travelled from their
+   place on the homepage to the top of /lab. Rafael took that out: scrolled
+   anywhere but the right spot, the words flew across the screen.
+   Pages that don't import this file navigate as before. */
+
+@view-transition { navigation: auto; }
+
+::view-transition-group(*) {
+  animation-duration: 0.5s;
+  animation-timing-function: cubic-bezier(.77, 0, .175, 1);
+}
+/* the outgoing page steps back fast; the incoming one only fades in: both pages
+   raise their own pieces, and a second rise on top of that read as a stutter */
+::view-transition-old(root) { animation: vt-page-out 0.24s cubic-bezier(.23, 1, .32, 1) both; }
+::view-transition-new(root) { animation: vt-fade-in 0.3s ease 0.06s both; }
+@keyframes vt-page-out { to { opacity: 0; } }
+@keyframes vt-fade-in { from { opacity: 0; } }
+
+.vt-dock-avatar { view-transition-name: dock-avatar; }
+
+/* The bar, desktop (deep-dived, Nov 9): nothing flies.
+   - The category filter is one piece on both pages: folded it reads "all ›"
+     on each, so it simply stays where it is (a blended crossfade if the
+     label differs, never a dip).
+   - The date filter is /lab's own: it unfolds from its left edge, beside the
+     category filter, once the page has mostly turned (and folds back into it
+     on the way home), so it never overlaps anything.
+   - About is the homepage's own: it fades in place (below).
+   The avatar and the theme toggle sit in the same spots on both pages and
+   don't move. */
+.vt-dock-filter { view-transition-name: dock-filter; }
+.vt-dock-about { view-transition-name: dock-about; }
+.vt-filters-when { view-transition-name: filters-when; }
+/* the browser's own crossfade (blended, so an identical pill stays solid the
+   whole way through instead of dipping), kept short */
+::view-transition-image-pair(dock-filter) { animation-duration: 0.22s; }
+::view-transition-old(dock-filter), ::view-transition-new(dock-filter) { animation-duration: 0.22s; }
+::view-transition-group(filters-when) { animation: none; }
+::view-transition-new(filters-when) { animation: vt-unfold 0.34s cubic-bezier(.23, 1, .32, 1) 0.2s both; }
+::view-transition-old(filters-when) { animation: vt-fold 0.2s cubic-bezier(.23, 1, .32, 1) both; }
+@keyframes vt-unfold { from { clip-path: inset(0 100% 0 0 round 16px); opacity: 0; } }
+@keyframes vt-fold { to { clip-path: inset(0 100% 0 0 round 16px); opacity: 0; } }
+
+/* About doesn't fly: mid-transition its glass shows without the blur and reads
+   as a flat block, so it just fades in place, quickly */
+::view-transition-old(dock-about) { animation: vt-page-out 0.15s ease both; }
+::view-transition-new(dock-about) { animation: vt-fade-in 0.22s ease 0.22s both; }
+.vt-dock-theme { view-transition-name: dock-theme; }
+
+/* Phones: the bar turns over with the page, so nothing is held. */
+@media (max-width: 820px) {
+  .vt-dock-avatar, .vt-dock-theme,
+  .vt-dock-filter, .vt-dock-about, .vt-filters-when { view-transition-name: none; }
+  /* out, then in (barely overlapping), so the two bars never sit on top of
+     each other: the dock simply turns over with the page */
+  ::view-transition-old(root) { animation: vt-page-out 0.14s ease both; }
+  ::view-transition-new(root) { animation: vt-fade-in 0.24s ease 0.12s both; }
+}
+
+/* reduced motion: a plain quick crossfade instead (gentler, not zero) */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*) { animation: none !important; }
+  ::view-transition-old(*) { animation: vt-page-out 0.2s ease both !important; }
+  ::view-transition-new(*) { animation: vt-fade-in 0.2s ease both !important; transform: none; }
+  @keyframes vt-fade-in { from { opacity: 0; } }
+}
