@@ -61,3 +61,6 @@ html.theme-switching .ts-ico svg { transition: opacity .38s var(--ease), transfo
   .dock-theme[class]:hover { background: var(--glass-pill); }
 }
 
+/* temp: hide the «Досье» button everywhere; the page stays reachable by its direct URL */
+.vt-dock-about[class] { display: none !important; pointer-events: none !important; }
+
