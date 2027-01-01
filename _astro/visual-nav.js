@@ -1,6 +1,7 @@
 (function(){
   'use strict';
-  var TRIGGER = '.filter-btn[data-filter="visual"], .footer-q';
+  var TRIGGER = '.footer-q';
+  var VISUAL_BTN = '.filter-btn[data-filter="visual"]';
   // clean URL on the web (GitHub Pages serves /visual for visual.html);
   // opened from disk the .html file is needed
   var DEST = location.protocol === 'file:' ? 'visual.html' : 'visual';
@@ -307,7 +308,9 @@
 
   document.addEventListener('pointerover', function(e){
     var t = e.target;
-    if (t && t.closest && t.closest(TRIGGER)) prefetch();
+    if (!t || !t.closest) return;
+    if (t.closest(VISUAL_BTN)) preloadVisual();
+    if (t.closest(TRIGGER)) prefetch();
   }, true);
   document.addEventListener('pointerdown', function(e){
     var t = e.target;
@@ -340,6 +343,14 @@
   document.addEventListener('click', function(e){
     var t = e.target;
     if (!t || !t.closest) return;
+    var vbtn = t.closest(VISUAL_BTN);
+    if (vbtn) {
+      e.preventDefault();
+      e.stopPropagation();
+      e.stopImmediatePropagation();
+      window.location.href = DEST;
+      return;
+    }
     var trigger = t.closest(TRIGGER);
     if (!trigger) return;
     e.preventDefault();
