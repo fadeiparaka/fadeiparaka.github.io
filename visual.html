@@ -356,6 +356,190 @@
   @media (prefers-reduced-motion: reduce) {
     html.dw-arrive .island-wrap { animation: none; }
   }
+
+  /* Folder (component from shwn.design) — sits in the lower-left corner */
+  .folder-dock {
+    position: fixed;
+    left: 110px;
+    bottom: 18px;
+    z-index: 30;
+    width: 184.32px;
+    height: 149.76px;
+  }
+  .folder-ds {
+    --fld-ground-bg: #000;
+    --fld-ground-shadow: 0 20px 50px -12px #000c;
+    --fld-body-gradient: radial-gradient(circle at 50% 0%, #3a3a3a 0%, #1a1a1a 60%, #050505 100%);
+    --fld-body-vignette: linear-gradient(to top, #00000080, transparent);
+    --fld-border-stroke: #fff6;
+    --fld-paper-gradient: radial-gradient(circle at 50% 0%, #313131 0%, #1f1f1f 60%, #191919 100%);
+    --fld-paper-border: #ffffff0d;
+    --fld-paper-inset-shadow: 0 .5px 0 #ffffff59 inset, .5px 0 0 #ffffff1a inset, -.5px 0 0 #ffffff1a inset;
+    --fld-skeleton: #404040cc;
+    --fld-front-bg: #2626261a;
+    --fld-front-border-x: #ffffff05;
+    --fld-front-border-t: #ffffff0d;
+    --fld-front-shadow: 0 .5px 0 #fff3 inset, 1px 0 0 #ffffff1a inset, -1px 0 0 #ffffff1a inset, 0 -5px 10px -3px #0000004d, 0 0 20px 0 #00000080 inset;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16rem;
+    height: 13rem;
+    transform: scale(.72);
+    transform-origin: top left;
+    color-scheme: dark;
+  }
+  .folder {
+    position: relative;
+    display: block;
+    width: 16rem;
+    height: 13rem;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+    perspective: 500px;
+    transform: scale(1);
+    transition: transform .5s cubic-bezier(.34, 1.56, .64, 1);
+  }
+  .folder:hover { transform: scale(1.04); }
+  .folder:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; border-radius: 1.25rem; }
+  .folder-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+  .folder-v2-ground {
+    pointer-events: none;
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: -10;
+    height: 80%;
+    border-radius: 1.5rem;
+    background: var(--fld-ground-bg);
+    box-shadow: var(--fld-ground-shadow);
+  }
+  .folder-v2-body {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 1.5rem;
+    background: var(--fld-body-gradient);
+  }
+  .folder-v2-body-vignette { position: absolute; inset: 0; background: var(--fld-body-vignette); }
+  .folder-border { pointer-events: none; position: absolute; inset: 0; width: 100%; height: 100%; }
+  .folder-v2-border-path { stroke: var(--fld-border-stroke); }
+  .folder-papers-wrap {
+    position: absolute;
+    inset-inline: .75rem;
+    bottom: 2.25rem;
+    height: 70%;
+    border-radius: 1rem;
+    transform-style: preserve-3d;
+  }
+  .folder-v2-paper {
+    position: absolute;
+    inset-inline: .25rem;
+    height: 140px;
+    overflow: hidden;
+    border-radius: .5rem;
+    background: var(--fld-paper-gradient);
+    border: .5px solid var(--fld-paper-border);
+    box-shadow: var(--fld-paper-inset-shadow);
+    transition: transform .5s cubic-bezier(.34, 1.46, .64, 1);
+    will-change: transform;
+  }
+  .fld-paper-a { transform: translate(0px, 1px) rotate(0deg) scale(1); }
+  .folder:hover:not(.is-open) .fld-paper-a { transform: translate(0px, -20px) rotate(5deg) scale(1); }
+  .folder.is-open .fld-paper-a { transform: translate(-130px, -160px) rotate(-8deg) scale(1.1); }
+  .fld-paper-b { transform: translate(0px, 4px) rotate(1deg) scale(1); }
+  .folder:hover:not(.is-open) .fld-paper-b { transform: translate(0px, -16px) rotate(1deg) scale(1); }
+  .folder.is-open .fld-paper-b { transform: translate(0px, -170px) rotate(0deg) scale(1.1); }
+  .fld-paper-c { transform: translate(0px, 7px) rotate(-2deg) scale(1); }
+  .folder:hover:not(.is-open) .fld-paper-c { transform: translate(0px, -12px) rotate(-2deg) scale(1); }
+  .folder.is-open .fld-paper-c { transform: translate(130px, -160px) rotate(8deg) scale(1.1); }
+  .folder-paper-body {
+    display: flex;
+    animation: fld-pulse 2s cubic-bezier(.4, 0, .6, 1) infinite;
+    flex-direction: column;
+    padding: 1rem;
+  }
+  .fld-body-a { gap: .25rem; }
+  .fld-body-bc { gap: .5rem; }
+  @keyframes fld-pulse { 50% { opacity: .5; } }
+  .folder-v2-skeleton { background: var(--fld-skeleton); }
+  .fld-flex { display: flex; }
+  .fld-start { align-items: flex-start; }
+  .fld-gap1 { gap: .25rem; }
+  .fld-gap15 { gap: .375rem; }
+  .fld-space > * + * { margin-top: .25rem; }
+  .fld-mt1 { margin-top: .25rem; }
+  .fld-mt2 { margin-top: .5rem; }
+  .fld-sq { aspect-ratio: 1; }
+  .fld-r2 { border-radius: 2px; }
+  .fld-r4 { border-radius: 4px; }
+  .fld-rsm { border-radius: .25rem; }
+  .fld-rmd { border-radius: .375rem; }
+  .fld-h2 { height: .5rem; }
+  .fld-h3 { height: .75rem; }
+  .fld-h4 { height: 1rem; }
+  .fld-h6 { height: 1.5rem; }
+  .fld-h8 { height: 2rem; }
+  .fld-h10 { height: 2.5rem; }
+  .fld-w24 { width: 1.5rem; }
+  .fld-w32 { width: 2rem; }
+  .fld-w48 { width: 3rem; }
+  .fld-w64 { width: 4rem; }
+  .fld-w80 { width: 5rem; }
+  .fld-p10 { width: 10%; }
+  .fld-p20 { width: 20%; }
+  .fld-p40 { width: 40%; }
+  .fld-p75 { width: 75%; }
+  .fld-p83 { width: 83.3333%; }
+  .fld-p100 { width: 100%; }
+  .folder-flap-wrap {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transform-origin: bottom center;
+    transform: rotateX(-25deg);
+    transition: transform .5s cubic-bezier(.34, 1.46, .64, 1);
+    will-change: transform;
+  }
+  .folder:hover:not(.is-open) .folder-flap-wrap { transform: rotateX(-35deg); }
+  .folder.is-open .folder-flap-wrap { transform: rotateX(-55deg); }
+  .folder-v2-front {
+    position: absolute;
+    inset-inline: 2px;
+    bottom: 0;
+    height: 85%;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    background: var(--fld-front-bg);
+    border-top: .5px solid var(--fld-front-border-t);
+    border-left: .5px solid var(--fld-front-border-x);
+    border-right: .5px solid var(--fld-front-border-x);
+    box-shadow: var(--fld-front-shadow);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+  .folder-noise {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    opacity: .15;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+  @media (max-width: 720px) {
+    .folder-dock { left: 56px; bottom: 10px; width: 128px; height: 104px; }
+    .folder-ds { transform: scale(.5); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .folder, .folder-v2-paper, .folder-flap-wrap { transition: none !important; }
+    .folder-paper-body { animation: none; }
+  }
 </style>
 </head>
 <body>
@@ -380,6 +564,92 @@
 
   <main class="stage" id="stage" aria-label="Visual — вращающаяся галерея работ"></main>
 
+
+  <div class="folder-dock">
+    <div class="folder-ds">
+      <button class="folder" id="folderBtn" type="button" aria-label="Открыть папку" aria-pressed="false">
+        <svg class="folder-defs" aria-hidden="true">
+          <defs>
+            <clipPath id="folderClip" clipPathUnits="objectBoundingBox">
+              <path d="M3.46875 17.7524C3.46875 11.5385 3.46875 8.43151 4.67806 6.05811C5.7418 3.9704 7.43915 2.27305 9.52686 1.20931C11.9003 0 15.0072 0 21.2211 0H26.1943C28.0595 0 28.9921 0 29.8977 0.150903C30.7017 0.284869 31.4884 0.507013 32.2437 0.813315C33.0945 1.15834 33.8894 1.6461 35.4791 2.62162L42.1905 6.73999C43.7803 7.71551 44.5751 8.20327 45.4259 8.54829C46.1812 8.85459 46.968 9.07674 47.7719 9.2107C48.6775 9.36161 49.6101 9.36161 51.4753 9.36161H96.6687C102.883 9.36161 105.99 9.36161 108.363 10.5709C110.451 11.6347 112.148 13.332 113.212 15.4197C114.421 17.7931 114.421 20.9001 114.421 27.114V71.703C114.421 77.9169 114.421 81.0239 113.212 83.3973C112.148 85.485 110.451 87.1823 108.363 88.2461C105.99 89.4554 102.883 89.4554 96.6687 89.4554H21.2211C15.0072 89.4554 11.9003 89.4554 9.52686 88.2461C7.43915 87.1823 5.7418 85.485 4.67806 83.3973C3.46875 81.0239 3.46875 77.9169 3.46875 71.703V17.7524Z" transform="scale(0.009013, 0.011179) translate(-3.47, 0)"/>
+            </clipPath>
+          </defs>
+        </svg>
+        <div class="folder-v2-ground"></div>
+        <div class="folder-v2-body" style="clip-path:url(#folderClip)">
+          <div class="folder-v2-body-vignette"></div>
+          <svg class="folder-border" viewBox="3.47 0 110.95 89.45" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path class="folder-v2-border-path" d="M21.2207 0.520508H26.1943C28.0762 0.520508 28.9591 0.521857 29.8125 0.664062C30.5785 0.791726 31.3282 1.00312 32.0479 1.29492C32.8496 1.62004 33.6033 2.08032 35.207 3.06445L41.9189 7.18359C43.4942 8.15022 44.3307 8.6654 45.2305 9.03027C46.0212 9.35093 46.8449 9.58339 47.6865 9.72363C48.6443 9.88322 49.6271 9.88184 51.4756 9.88184H96.6689C99.7844 9.88184 102.09 9.88222 103.914 10.0312C105.732 10.1798 107.026 10.4732 108.127 11.0342C110.117 12.0481 111.734 13.6664 112.748 15.6562C113.309 16.7574 113.603 18.0513 113.752 19.8691C113.901 21.6932 113.901 23.9988 113.901 27.1143V71.7031C113.901 74.8186 113.901 77.1242 113.752 78.9482C113.603 80.7661 113.309 82.06 112.748 83.1611C111.734 85.1508 110.117 86.7684 108.127 87.7822C107.026 88.3433 105.732 88.6376 103.914 88.7861C102.09 88.9352 99.7844 88.9355 96.6689 88.9355H21.2207C18.1056 88.9355 15.8005 88.9351 13.9766 88.7861C12.1586 88.6376 10.8639 88.3433 9.7627 87.7822C7.77305 86.7683 6.15541 85.1508 5.1416 83.1611C4.58056 82.06 4.28722 80.7661 4.13867 78.9482C3.98964 77.1242 3.98926 74.8186 3.98926 71.7031V17.752C3.98926 14.6368 3.98968 12.3317 4.13867 10.5078C4.28721 8.68982 4.58053 7.39511 5.1416 6.29395C6.15544 4.30432 7.77307 2.68669 9.7627 1.67285C10.8639 1.11178 12.1586 0.818458 13.9766 0.669922C15.8005 0.520928 18.1056 0.520508 21.2207 0.520508Z" stroke-width="0.3" shape-rendering="crispEdges"/>
+          </svg>
+        </div>
+        <div class="folder-papers-wrap">
+          <div class="folder-v2-paper fld-paper-a">
+            <div class="folder-paper-body fld-body-a">
+              <div class="folder-v2-skeleton fld-h3 fld-p20 fld-r4"></div>
+              <div>
+                <div class="folder-v2-skeleton fld-h2 fld-p40 fld-r4"></div>
+                <div class="folder-v2-skeleton fld-mt2 fld-h8 fld-p83 fld-r4"></div>
+                <div class="folder-v2-skeleton fld-mt1 fld-h2 fld-p75 fld-r4"></div>
+                <div class="fld-mt1 fld-flex fld-gap1">
+                  <div class="folder-v2-skeleton fld-mt1 fld-sq fld-p10 fld-r4"></div>
+                  <div class="folder-v2-skeleton fld-mt1 fld-sq fld-p10 fld-r4"></div>
+                  <div class="folder-v2-skeleton fld-mt1 fld-sq fld-p10 fld-r4"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="folder-v2-paper fld-paper-b">
+            <div class="folder-paper-body fld-body-bc">
+              <div class="fld-flex fld-start fld-gap15">
+                <div>
+                  <div class="folder-v2-skeleton fld-mt1 fld-h3 fld-w32 fld-r4"></div>
+                  <div class="folder-v2-skeleton fld-mt1 fld-h2 fld-w48 fld-r2"></div>
+                </div>
+              </div>
+              <div class="fld-space">
+                <div class="folder-v2-skeleton fld-h2 fld-p100 fld-r4"></div>
+                <div class="folder-v2-skeleton fld-h2 fld-w32 fld-r4"></div>
+                <div class="fld-flex fld-gap1">
+                  <div class="fld-space">
+                    <div class="folder-v2-skeleton fld-h4 fld-w48 fld-rmd"></div>
+                    <div class="folder-v2-skeleton fld-h6 fld-w80 fld-rmd"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="folder-v2-paper fld-paper-c">
+            <div class="folder-paper-body fld-body-bc">
+              <div class="fld-flex fld-start fld-gap15">
+                <div class="folder-v2-skeleton fld-h8 fld-w32 fld-rmd"></div>
+                <div>
+                  <div class="folder-v2-skeleton fld-mt1 fld-h3 fld-w32 fld-r4"></div>
+                  <div class="folder-v2-skeleton fld-mt1 fld-h2 fld-w48 fld-r2"></div>
+                </div>
+              </div>
+              <div class="fld-space">
+                <div class="folder-v2-skeleton fld-h2 fld-p100 fld-r4"></div>
+                <div class="folder-v2-skeleton fld-h2 fld-w64 fld-r4"></div>
+                <div class="fld-flex fld-gap1">
+                  <div class="folder-v2-skeleton fld-h10 fld-w48 fld-rmd"></div>
+                  <div class="fld-space">
+                    <div class="folder-v2-skeleton fld-h4 fld-w48 fld-rmd"></div>
+                    <div class="folder-v2-skeleton fld-h2 fld-w24 fld-r4"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="folder-flap-wrap">
+          <div class="folder-v2-front">
+            <div class="folder-noise"></div>
+          </div>
+        </div>
+      </button>
+    </div>
+  </div>
+
   <div class="vlb" id="vlb" role="dialog" aria-modal="true" aria-label="Просмотр работы" aria-hidden="true">
     <button class="vlb__close" id="vlbClose" type="button" aria-label="Закрыть">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M6 18 18 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
@@ -395,28 +665,16 @@
     "use strict";
 
     var WORKS = [
-      { src: "projects/aidb-identity/carousel/01_aidb-logo_02.webp", title: "AIDb — Логотип" },
-      { src: "projects/ibm-live-nation/carousel/03_offset_comp_247173-1.webp", title: "IBM × Live Nation — Сцена" },
-      { src: "projects/nucleus/carousel/07_nucleus-graphics_07.webp", title: "Nucleus — Графика" },
-      { src: "projects/kpr-web-game/carousel/03_rw-kitchen_02.webp", title: "Ramen Wars — Кухня" },
-      { src: "projects/zalt/carousel/02_zalt_mark_01.webp", title: "Zalt — Айдентика" },
-      { src: "projects/vidmob-dashboard/carousel/01_vidmob_cover_01.webp", title: "Vidmob — Дашборд" },
-      { src: "projects/aidb-identity/carousel/04_aidb-mac-os_icons.webp", title: "AIDb — Иконки" },
-      { src: "projects/kpr/carousel/02_kpr_portfolio_06.webp", title: "KPR — Коллаж" },
-      { src: "projects/aidb-identity/carousel/03_aidb-cards.webp", title: "AIDb — Носители" },
-      { src: "projects/nucleus/carousel/06_nucleus-graphics_08.webp", title: "Nucleus — Интерфейс" },
-      { src: "projects/ibm-live-nation/carousel/02_live-nation_mockup.webp", title: "IBM × Live Nation" },
-      { src: "projects/kpr/carousel/01_kpr_portfolio_00.webp", title: "KPR — Портфолио" },
-      { src: "projects/aidb-identity/carousel/02_aidb_color-palette.webp", title: "AIDb — Палитра" },
-      { src: "projects/kpr-web-game/carousel/01_rw-map_02.webp", title: "Ramen Wars — Карта" },
-      { src: "projects/vidmob-design-system/carousel/03_Vidmob_DS_Icon_Cover_02.webp", title: "Vidmob — Дизайн-система" },
-      { src: "projects/zalt/carousel/04_zalt_business-card_01.webp", title: "Zalt — Визитки" },
-      { src: "projects/nucleus/carousel/01_nucleus-logo_02.webp", title: "Nucleus — Логотип" },
-      { src: "projects/markor/carousel/01_Zest_Slide_02-1.webp", title: "Markor — Zest" },
-      { src: "projects/kpr-web-game/carousel/02_rw-dialogue_02.webp", title: "Ramen Wars — Диалог" },
-      { src: "projects/aidb-identity/carousel/06_aidb-keychain_01.webp", title: "AIDb — Мерч" }
+      { src: "works/01.png", title: "Т-Банк — Бюджет" },
+      { src: "works/02.png", title: "Т-Банк — Экран бюджета" },
+      { src: "works/03.png", title: "Т-Банк — Верх экрана" },
+      { src: "works/04.png", title: "Т-Банк — Грань корпуса" },
+      { src: "works/05.png", title: "Т-Банк — Кромка" },
+      { src: "works/06.png", title: "Т-Банк — Нижняя панель" },
+      { src: "works/07.png", title: "Т-Банк — Навигация" },
+      { src: "works/08.png", title: "Т-Банк — Оплата" }
     ];
-    var INNER_FROM = 12;
+    var INNER_FROM = 4;
 
     var stage = document.getElementById("stage");
     var themeBtn = document.getElementById("themeBtn");
@@ -643,6 +901,16 @@
       syncTheme();
     });
     syncTheme();
+
+    // Folder component from shwn.design: hover lifts the papers, click opens it
+    var folderBtn = document.getElementById("folderBtn");
+    if (folderBtn) {
+      folderBtn.addEventListener("click", function () {
+        var open = folderBtn.classList.toggle("is-open");
+        folderBtn.setAttribute("aria-pressed", open ? "true" : "false");
+        folderBtn.setAttribute("aria-label", open ? "Закрыть папку" : "Открыть папку");
+      });
+    }
 
     makeTiles();
     layout();

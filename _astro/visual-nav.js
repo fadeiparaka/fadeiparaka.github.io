@@ -14,26 +14,14 @@
   var idleTimer = 0;
   var VISUAL_IMAGES = [
     'bio/fadei.webp',
-    'projects/aidb-identity/carousel/01_aidb-logo_02.webp',
-    'projects/ibm-live-nation/carousel/03_offset_comp_247173-1.webp',
-    'projects/nucleus/carousel/07_nucleus-graphics_07.webp',
-    'projects/kpr-web-game/carousel/03_rw-kitchen_02.webp',
-    'projects/zalt/carousel/02_zalt_mark_01.webp',
-    'projects/vidmob-dashboard/carousel/01_vidmob_cover_01.webp',
-    'projects/aidb-identity/carousel/04_aidb-mac-os_icons.webp',
-    'projects/kpr/carousel/02_kpr_portfolio_06.webp',
-    'projects/aidb-identity/carousel/03_aidb-cards.webp',
-    'projects/nucleus/carousel/06_nucleus-graphics_08.webp',
-    'projects/ibm-live-nation/carousel/02_live-nation_mockup.webp',
-    'projects/kpr/carousel/01_kpr_portfolio_00.webp',
-    'projects/aidb-identity/carousel/02_aidb_color-palette.webp',
-    'projects/kpr-web-game/carousel/01_rw-map_02.webp',
-    'projects/vidmob-design-system/carousel/03_Vidmob_DS_Icon_Cover_02.webp',
-    'projects/zalt/carousel/04_zalt_business-card_01.webp',
-    'projects/nucleus/carousel/01_nucleus-logo_02.webp',
-    'projects/markor/carousel/01_Zest_Slide_02-1.webp',
-    'projects/kpr-web-game/carousel/02_rw-dialogue_02.webp',
-    'projects/aidb-identity/carousel/06_aidb-keychain_01.webp'
+    'works/01.png',
+    'works/02.png',
+    'works/03.png',
+    'works/04.png',
+    'works/05.png',
+    'works/06.png',
+    'works/07.png',
+    'works/08.png'
   ];
 
   // Warm the gallery page + every picture it shows as soon as the visitor
@@ -54,7 +42,7 @@
     try {
       fetch(DEST).then(function(r){ return r && r.ok ? r.text() : ''; })['catch'](function(){ return ''; }).then(function(txt){
         var found = {};
-        var re = new RegExp('(?:projects/[A-Za-z0-9_./-]+[.](?:webp|png|jpg|jpeg)|bio/[A-Za-z0-9_./-]+[.](?:webp|png|jpg|jpeg))', 'g');
+        var re = new RegExp('(?:works/[A-Za-z0-9_./-]+[.](?:webp|png|jpg|jpeg)|bio/[A-Za-z0-9_./-]+[.](?:webp|png|jpg|jpeg))', 'g');
         var m;
         while ((m = re.exec(txt || ''))) found[m[0]] = 1;
         var list = Object.keys(found);
