@@ -64,7 +64,8 @@
     --preview-border: rgba(255, 255, 255, .13);
     --preview-ph: linear-gradient(145deg, #242424, #151515);
     --preview-line: rgba(255, 255, 255, .22);
-    --preview-shadow: rgba(0, 0, 0, .5);
+    --preview-shadow: rgba(0, 0, 0, .42);
+    --panel-shadow: 0 0 60px rgba(0, 0, 0, .34);
     --seam: rgba(255, 255, 255, .42);
     --empty-fg: rgba(242, 240, 235, .42);
     --muted: rgba(242, 240, 235, .55);
@@ -88,7 +89,8 @@
     --preview-border: rgba(0, 0, 0, .09);
     --preview-ph: linear-gradient(145deg, #f7f7f7, #e9e9e9);
     --preview-line: rgba(0, 0, 0, .14);
-    --preview-shadow: rgba(0, 0, 0, .18);
+    --preview-shadow: rgba(0, 0, 0, .13);
+    --panel-shadow: 0 0 48px rgba(0, 0, 0, .08);
     --seam: rgba(0, 0, 0, .38);
     --empty-fg: rgba(12, 12, 12, .42);
     --muted: rgba(12, 12, 12, .55);
@@ -130,9 +132,10 @@
     -webkit-backdrop-filter: blur(30px) saturate(1.5);
     backdrop-filter: blur(30px) saturate(1.5);
     color: var(--glass-ink);
-    box-shadow: 0 12px 36px rgba(0, 0, 0, .22);
+    box-shadow: 0 0 32px rgba(0, 0, 0, .16);
     white-space: nowrap;
   }
+  html[data-theme="light"] .island { box-shadow: 0 0 34px rgba(0, 0, 0, .10); }
   .island__logo {
     display: block;
     width: 40px;
@@ -231,11 +234,12 @@
   }
   .folder-box { position: relative; width: 184.32px; height: 149.76px; flex: none; }
   .folder-label {
-    font-size: 14px;
+    font-size: 17px;
+    font-weight: 600;
     line-height: 1.2;
-    letter-spacing: .01em;
+    letter-spacing: -.005em;
     color: var(--fg);
-    opacity: .86;
+    opacity: 1;
     white-space: nowrap;
     cursor: pointer;
     user-select: none;
@@ -248,17 +252,17 @@
     position: absolute;
     left: 50%;
     top: 50%;
-    width: 96px;
-    height: 96px;
-    margin: -48px 0 0 -48px;
-    border-radius: 14px;
+    border-radius: 16px;
     overflow: hidden;
     background: var(--tile-bg);
     border: 1px solid var(--preview-border);
-    box-shadow: 0 22px 48px var(--preview-shadow);
+    box-shadow: 0 0 30px var(--preview-shadow);
+    width: 108px;
+    height: 108px;
+    margin: -54px 0 0 -54px;
     opacity: 0;
-    transform: translate(0px, 16px) scale(.7) rotate(0deg);
-    transition: transform .5s cubic-bezier(.22, 1.18, .36, 1), opacity .3s ease;
+    transform: translate(0px, 26px) scale(.32) rotate(0deg);
+    transition: transform .74s cubic-bezier(.17, .89, .32, 1.12), opacity .42s ease;
     will-change: transform, opacity;
   }
   .preview-card img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -276,23 +280,23 @@
   .ph-bar--c { width: 60%; }
   .folder-wrap:hover .preview-card:nth-child(1) {
     opacity: 1;
-    transform: translate(-78px, -110px) rotate(-9deg) scale(1);
+    transform: translate(-88px, -158px) rotate(-9deg) scale(1);
   }
   .folder-wrap:hover .preview-card:nth-child(2) {
     opacity: 1;
-    transform: translate(0px, -140px) rotate(1deg) scale(1);
-    transition-delay: .04s;
+    transform: translate(0px, -198px) rotate(1deg) scale(1);
+    transition-delay: .06s;
   }
   .folder-wrap:hover .preview-card:nth-child(3) {
     opacity: 1;
-    transform: translate(78px, -106px) rotate(10deg) scale(1);
-    transition-delay: .08s;
+    transform: translate(88px, -152px) rotate(10deg) scale(1);
+    transition-delay: .12s;
   }
 
   /* Folder component from shwn.design (adapted) */
   .folder-ds {
     --fld-ground-bg: #000;
-    --fld-ground-shadow: 0 20px 50px -12px #000c;
+    --fld-ground-shadow: 0 0 44px 2px rgba(0, 0, 0, .22);
     --fld-body-gradient: radial-gradient(circle at 50% 0%, #3a3a3a 0%, #1a1a1a 60%, #050505 100%);
     --fld-body-vignette: linear-gradient(to top, #00000080, transparent);
     --fld-border-stroke: #fff6;
@@ -314,7 +318,7 @@
   }
   .folder-ds--white {
     --fld-ground-bg: rgba(0, 0, 0, .2);
-    --fld-ground-shadow: 0 20px 46px -14px rgba(0, 0, 0, .32);
+    --fld-ground-shadow: 0 0 46px 2px rgba(0, 0, 0, .16);
     --fld-body-gradient: radial-gradient(circle at 50% 0%, #ffffff 0%, #f3f3f3 55%, #dadada 100%);
     --fld-body-vignette: linear-gradient(to top, rgba(0, 0, 0, .13), transparent);
     --fld-border-stroke: rgba(0, 0, 0, .24);
@@ -327,10 +331,10 @@
     --fld-front-border-t: rgba(255, 255, 255, .85);
     --fld-front-shadow: 0 .5px 0 rgba(255, 255, 255, .85) inset, 1px 0 0 rgba(255, 255, 255, .35) inset, -1px 0 0 rgba(255, 255, 255, .35) inset, 0 -5px 10px -3px rgba(0, 0, 0, .08), 0 0 20px 0 rgba(255, 255, 255, .4) inset;
   }
-  .folder-ds--white .folder-v2-body { box-shadow: 0 22px 40px -20px rgba(0, 0, 0, .3); }
+  .folder-ds--white .folder-v2-body { box-shadow: 0 0 34px rgba(0, 0, 0, .11); }
   .folder-ds--gray {
     --fld-ground-bg: rgba(0, 0, 0, .38);
-    --fld-ground-shadow: 0 20px 50px -12px rgba(0, 0, 0, .5);
+    --fld-ground-shadow: 0 0 46px 2px rgba(0, 0, 0, .18);
     --fld-body-gradient: radial-gradient(circle at 50% 0%, #b9b9b9 0%, #8b8b8b 56%, #5b5b5b 100%);
     --fld-body-vignette: linear-gradient(to top, rgba(0, 0, 0, .3), transparent);
     --fld-border-stroke: rgba(255, 255, 255, .42);
@@ -345,7 +349,7 @@
   }
   .folder-ds--black {
     --fld-ground-bg: #000;
-    --fld-ground-shadow: 0 20px 50px -12px #000c;
+    --fld-ground-shadow: 0 0 44px 2px rgba(0, 0, 0, .22);
     --fld-body-gradient: radial-gradient(circle at 50% 0%, #3a3a3a 0%, #1a1a1a 60%, #050505 100%);
     --fld-body-vignette: linear-gradient(to top, #00000080, transparent);
     --fld-border-stroke: #fff6;
@@ -375,7 +379,7 @@
     transform: scale(1);
     transition: transform .5s cubic-bezier(.34, 1.56, .64, 1);
   }
-  .folder:hover { transform: scale(1.04); }
+  .folder-wrap:hover .folder { transform: scale(1.04); }
   .folder:focus-visible { outline: 2px solid var(--fg); outline-offset: 6px; border-radius: 1.25rem; }
   .folder-v2-ground {
     pointer-events: none;
@@ -415,15 +419,15 @@
     background: var(--fld-paper-gradient);
     border: .5px solid var(--fld-paper-border);
     box-shadow: var(--fld-paper-inset-shadow);
-    transition: transform .5s cubic-bezier(.34, 1.46, .64, 1);
+    transition: transform .58s cubic-bezier(.25, .92, .32, 1.18);
     will-change: transform;
   }
   .fld-paper-a { transform: translate(0px, 1px) rotate(0deg) scale(1); }
-  .folder-wrap:hover .fld-paper-a { transform: translate(0px, -20px) rotate(5deg) scale(1); }
+  .folder-wrap:hover .fld-paper-a { transform: translate(-130px, -160px) rotate(-8deg) scale(1.1); }
   .fld-paper-b { transform: translate(0px, 4px) rotate(1deg) scale(1); }
-  .folder-wrap:hover .fld-paper-b { transform: translate(0px, -16px) rotate(1deg) scale(1); }
+  .folder-wrap:hover .fld-paper-b { transform: translate(0px, -170px) rotate(0deg) scale(1.1); }
   .fld-paper-c { transform: translate(0px, 7px) rotate(-2deg) scale(1); }
-  .folder-wrap:hover .fld-paper-c { transform: translate(0px, -12px) rotate(-2deg) scale(1); }
+  .folder-wrap:hover .fld-paper-c { transform: translate(130px, -160px) rotate(8deg) scale(1.1); }
   .folder-paper-body {
     display: flex;
     animation: fld-pulse 2s cubic-bezier(.4, 0, .6, 1) infinite;
@@ -469,10 +473,10 @@
     transform-style: preserve-3d;
     transform-origin: bottom center;
     transform: rotateX(-25deg);
-    transition: transform .5s cubic-bezier(.34, 1.46, .64, 1);
+    transition: transform .58s cubic-bezier(.25, .92, .32, 1.18);
     will-change: transform;
   }
-  .folder-wrap:hover .folder-flap-wrap { transform: rotateX(-35deg); }
+  .folder-wrap:hover .folder-flap-wrap { transform: rotateX(-55deg); }
   .folder-v2-front {
     position: absolute;
     inset-inline: 2px;
@@ -512,7 +516,7 @@
     transform: translateY(18px) scale(.965);
     transition: opacity .38s var(--ease), transform .5s var(--ease), visibility .38s;
     will-change: transform, opacity;
-    box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .55);
+    box-shadow: var(--panel-shadow);
   }
   .slot[data-i="0"] .panel { transform-origin: left bottom; }
   .slot[data-i="1"] .panel { transform-origin: center bottom; }
@@ -528,8 +532,8 @@
     border-bottom: 1px solid var(--panel-border);
   }
   .panel__title {
-    font-size: 15px;
-    font-weight: 500;
+    font-size: 16px;
+    font-weight: 600;
     line-height: 1.2;
     letter-spacing: .01em;
     color: var(--fg);
@@ -567,15 +571,18 @@
   .panel-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 7px;
+    column-gap: 7px;
+    row-gap: 0;
+    grid-auto-rows: 1px;
+    grid-auto-flow: dense;
+    align-items: stretch;
   }
   .panel.is-narrow .panel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid-tile {
     position: relative;
     display: block;
-    aspect-ratio: 1 / 1;
     padding: 0;
-    margin: 0;
+    margin: 0 0 7px;
     border: 0;
     border-radius: 12px;
     overflow: hidden;
@@ -586,6 +593,8 @@
     -webkit-tap-highlight-color: transparent;
   }
   .grid-tile img {
+    position: absolute;
+    inset: 0;
     display: block;
     width: 100%;
     height: 100%;
@@ -829,7 +838,7 @@
         label: "мои работы",
         tone: "black",
         layout: "grid",
-        items: (window.WORKS_MY || []).slice(),
+        items: shuffle(window.WORKS_MY || []),
         emptyText: "Материалы появятся позже"
       }
     ];
@@ -923,13 +932,17 @@
       return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
 
-    function pickRandom(list, n) {
+    function shuffle(list) {
       var a = list.slice();
       for (var i = a.length - 1; i > 0; i--) {
         var j = Math.floor(Math.random() * (i + 1));
         var t = a[i]; a[i] = a[j]; a[j] = t;
       }
-      return a.slice(0, n);
+      return a;
+    }
+
+    function pickRandom(list, n) {
+      return shuffle(list).slice(0, n);
     }
 
     function itemSrc(it) {
@@ -953,6 +966,29 @@
 
     function emptyHtml(text) {
       return '<div class="panel-empty">' + EMPTY_SVG + '<p>' + esc(text) + '</p></div>';
+    }
+
+    function layoutGrid(panel) {
+      var grid = panel.querySelector(".panel-grid");
+      if (!grid) return;
+      var cols = panel.classList.contains("is-narrow") ? 2 : 3;
+      var gap = 7;
+      var width = grid.clientWidth || (panel.clientWidth - 24);
+      if (width <= 0) return;
+      var colW = (width - gap * (cols - 1)) / cols;
+      var tiles = grid.querySelectorAll(".grid-tile");
+      for (var i = 0; i < tiles.length; i++) {
+        var t = tiles[i];
+        var w = parseFloat(t.getAttribute("data-w")) || 0;
+        var h = parseFloat(t.getAttribute("data-h")) || 0;
+        var span = (t.getAttribute("data-big") === "1" && cols > 1) ? 2 : 1;
+        t.style.gridColumn = "span " + span;
+        if (w > 0 && h > 0) {
+          var wpx = span * colW + gap * (span - 1);
+          var hpx = wpx * h / w;
+          t.style.gridRow = "span " + Math.max(20, Math.round(hpx) + gap);
+        }
+      }
     }
 
     function renderPanelContent(i) {
@@ -982,9 +1018,31 @@
         var src = itemSrc(it);
         if (!src) return "";
         var title = (it && typeof it === "object" && it.title) ? it.title : "";
-        return '<button class="grid-tile" type="button" data-src="' + esc(src) + '" aria-label="Открыть изображение">' +
+        var w = (it && typeof it === "object" && it.w) ? it.w : 0;
+        var h = (it && typeof it === "object" && it.h) ? it.h : 0;
+        var big = (idx % 8 === 3) && w > 0 && h > 0 && (w / h >= 0.78);
+        var attrs = ' data-src="' + esc(src) + '" data-big="' + (big ? "1" : "0") + '"';
+        attrs += ' data-w="' + (w || 1) + '" data-h="' + (h || 1) + '"';
+        return '<button class="grid-tile" type="button"' + attrs + ' aria-label="Открыть изображение">' +
           '<img loading="lazy" decoding="async" src="' + esc(src) + '" alt="' + esc(title) + '"></button>';
       }).join("") + '</div>';
+      var gridEl = content.querySelector(".panel-grid");
+      if (gridEl) {
+        gridEl.querySelectorAll(".grid-tile img").forEach(function (img) {
+          img.addEventListener("load", function () {
+            var tile = img.closest(".grid-tile");
+            if (!tile) return;
+            var curW = parseFloat(tile.getAttribute("data-w")) || 0;
+            var curH = parseFloat(tile.getAttribute("data-h")) || 0;
+            if ((curW <= 1 || curH <= 1) && img.naturalWidth && img.naturalHeight) {
+              tile.setAttribute("data-w", String(img.naturalWidth));
+              tile.setAttribute("data-h", String(img.naturalHeight));
+              layoutGrid(panel);
+            }
+          }, { once: true });
+        });
+        layoutGrid(panel);
+      }
     }
 
     FOLDERS.forEach(function (f, i) {
@@ -1043,7 +1101,7 @@
       wrap.addEventListener("mouseleave", function () {
         window.setTimeout(function () {
           if (!wrap.matches(":hover")) previewEl.innerHTML = "";
-        }, 320);
+        }, 950);
       });
 
       folderBtn.addEventListener("click", function () { openFolder(i); });
@@ -1060,8 +1118,10 @@
     if ("ResizeObserver" in window) {
       var ro = new ResizeObserver(function (entries) {
         entries.forEach(function (en) {
-          var w = en.contentRect.width;
-          en.target.classList.toggle("is-narrow", w < 390);
+          var panel = en.target;
+          var narrow = en.contentRect.width < 390;
+          if (panel.classList.contains("is-narrow") !== narrow) panel.classList.toggle("is-narrow", narrow);
+          layoutGrid(panel);
         });
       });
       slots.forEach(function (s) { ro.observe(s.querySelector(".panel")); });
@@ -1086,6 +1146,7 @@
       slot.querySelector(".folder-preview").innerHTML = "";
       var panel = slot.querySelector(".panel");
       panel.setAttribute("aria-hidden", "false");
+      window.requestAnimationFrame(function () { layoutGrid(panel); });
       updateSeams();
     }
 
