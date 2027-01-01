@@ -3,6 +3,10 @@
 (function () {
   "use strict";
 
+  // The block editor is a local-only tool (opened from disk via file://).
+  // The published site uses the baked snapshot instead of exposing edit controls.
+  if (location.protocol !== "file:") return;
+
   var root = document.documentElement;
   var pageName = (location.pathname.split("/").pop() || "index.html").replace(/\.html$/i, "") || "index";
   var STATE_KEY = "siteEditor.v1.state." + pageName;
