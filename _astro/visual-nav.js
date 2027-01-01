@@ -13,15 +13,7 @@
   var preloadStarted = false;
   var idleTimer = 0;
   var VISUAL_IMAGES = [
-    'bio/fadei.webp',
-    'works/01.png',
-    'works/02.png',
-    'works/03.png',
-    'works/04.png',
-    'works/05.png',
-    'works/06.png',
-    'works/07.png',
-    'works/08.png'
+    'bio/fadei.webp'
   ];
 
   // Warm the gallery page + every picture it shows as soon as the visitor
