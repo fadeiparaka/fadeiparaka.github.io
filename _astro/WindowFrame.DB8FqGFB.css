@@ -48,7 +48,7 @@
     html:not([data-theme="light"]):has(.frame-backdrop[data-tint]) { --frame-bg: var(--bg); --card-bg: color-mix(in srgb, var(--ink) 5%, var(--bg)); }
     /* selected (an edge or corner hovered or dragged): square corners */
     html:has(.frame-handle:hover, .frame-handle.is-dragging, .col-handle:not(.col-handle--split):hover, .col-handle.is-dragging) { --frame-r: 0px; }
-    /* selected, the cards too (Dec 21 2026, Rafael: the grey between the cards read
+    /* selected, the cards too (Dec 21 2026, Fadei: the grey between the cards read
        dead while only the window lit up): every card in the window goes square with
        it and takes the same 1px ink line, so the page reads as a set of selected boxes.
        Two numbers carry it, 0 at rest and 1 selected, eased on <body> (the cards' own

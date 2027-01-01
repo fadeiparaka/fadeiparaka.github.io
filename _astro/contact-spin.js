@@ -81,7 +81,7 @@
     var canvas = link.querySelector('canvas');
     var svg = ICONS[link.getAttribute('data-contact')];
     if (!canvas || !svg) return;
-    flatspin.load(svg, { size: ICON, scale: DPR }).then(function(icon){
+    flatspin.load(svg, { size: ICON, scale: DPR, holes: "through" }).then(function(icon){
       canvas.width = SIZE * DPR; canvas.height = SIZE * DPR;
       var ctx = canvas.getContext('2d');
       var deg = 0, raf = 0;

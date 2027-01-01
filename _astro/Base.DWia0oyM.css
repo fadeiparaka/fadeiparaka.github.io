@@ -10,7 +10,7 @@
    page actually shows one of those characters. A third lighter than the
    whole file. */
 /* "Helvetica Neue": the reading face, for the essays, the case studies and the names on /lab (since Dec 25 2026; it
-   was Times). Grilli Type, web licence bought by Rafael: one weight, Regular, up to 10,000 visitors a month.
+   was Times). Grilli Type, web licence bought by Fadei: one weight, Regular, up to 10,000 visitors a month.
    There is no italic and no bold: text that asks for them gets the plain letter, or Monument (see "The reading
    face" further down), never a version faked by the browser. size-adjust draws it at the lowercase height Times
    had, which is Monument's at 17px, so the names on /lab keep their size. The reading size is --read.
@@ -25,7 +25,7 @@
 @property --hov { syntax: "<time>"; inherits: false; initial-value: 0.45s; }
 @media (hover: hover) and (pointer: fine) { :hover { --hov: 0.12s; } }
 
-/* ── The bottom fade on phones, one curve for every page (Rafael, Dec 26 2026) ──
+/* ── The bottom fade on phones, one curve for every page (Fadei, Dec 26 2026) ──
    Strong right behind the dock (which sits 14 to 62px up), gone quickly above
    it, then a long, faint tail, so neither edge can be seen. The first 80px sit
    below the screen edge, solid, for iPhone Safari's bar, plus the home-bar area
@@ -459,7 +459,7 @@ img, video { display: block; max-width: 100%; border-radius: 12px; }
   .case__heading { font-size: 0.92rem; }
 }
 
-/* Controls in lowercase, the way Rafael writes. Content (project names,
+/* Controls in lowercase, the way Fadei writes. Content (project names,
    headings, body copy) keeps its capitals. */
 .filter-btn,
 .seg__btn,

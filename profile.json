@@ -1,5 +1,5 @@
 {
-  "name": "Rafael Cespedes",
+  "name": "Fadei Paraka",
   "summary": "Designer in New York City, by way of Santiago, Dominican Republic. Ten-plus years building digital brands and products as one system. Senior Visual Designer, Product Creative at Robinhood; takes on select freelance work.",
   "location": "New York City",
   "current": {
@@ -9,28 +9,28 @@
   },
   "availability": "Full-time at Robinhood as Senior Visual Designer, Product Creative. Taking on select freelance work.",
   "contact": {
-    "email": "rafcesp@gmail.com",
+    "email": "fadey.paraka@gmail.com",
     "preferred": "email",
     "note": "Rates and start dates aren't published. The best first message says who it's from, what the project is, and the timeline."
   },
   "readingPreference": {
     "choice": "everything, clean versions first",
-    "statement": "Rafael is happy for AI agents and tools to read this site, every page of it. Each page also comes as clean markdown, with the same words and pictures: add .md to its address (https://rafaelcespedes.com/rueca.md). Tools that open a page for someone get that version by default; add ?view=page to an address to see the page itself.",
-    "robots": "https://rafaelcespedes.com/robots.txt"
+    "statement": "Fadei is happy for AI agents and tools to read this site, every page of it. Each page also comes as clean markdown, with the same words and pictures: add .md to its address (https://fadeiparaka.github.io/rueca.md). Tools that open a page for someone get that version by default; add ?view=page to an address to see the page itself.",
+    "robots": "https://fadeiparaka.github.io/robots.txt"
   },
   "links": {
-    "site": "https://rafaelcespedes.com",
-    "x": "https://x.com/rafcespedes",
-    "linkedin": "https://www.linkedin.com/in/rafaelcespedes/",
-    "github": "https://github.com/rafaelcespedes",
-    "email": "mailto:rafcesp@gmail.com",
-    "about": "https://rafaelcespedes.com/about",
-    "lab": "https://rafaelcespedes.com/lab",
-    "agentView": "https://rafaelcespedes.com/agents",
-    "guestbook": "https://rafaelcespedes.com/agents#guestbook",
-    "llms": "https://rafaelcespedes.com/llms.txt",
-    "llmsFull": "https://rafaelcespedes.com/llms-full.txt",
-    "profile": "https://rafaelcespedes.com/profile.json"
+    "site": "https://fadeiparaka.github.io",
+    "x": "https://x.com/fadeiparaka",
+    "linkedin": "https://www.linkedin.com/in/fadeiparaka/",
+    "github": "https://github.com/fadeiparaka",
+    "email": "mailto:fadey.paraka@gmail.com",
+    "about": "https://fadeiparaka.github.io/about",
+    "lab": "https://fadeiparaka.github.io/lab",
+    "agentView": "https://fadeiparaka.github.io/agents",
+    "guestbook": "https://fadeiparaka.github.io/agents#guestbook",
+    "llms": "https://fadeiparaka.github.io/llms.txt",
+    "llmsFull": "https://fadeiparaka.github.io/llms-full.txt",
+    "profile": "https://fadeiparaka.github.io/profile.json"
   },
   "about": [
     "I’m a designer based in New York City, by way of Santiago, Dominican Republic.",
@@ -38,7 +38,7 @@
     "That instinct became a career. Over the last ten-plus years I’ve built digital brands and products. Not as separate disciplines, but as one system, where how something looks, feels, and works is a single decision. I’ve done it across nearly every kind of environment: scrappy internships, creative agencies, big tech, startups, and my own independent practice.",
     "Lately I’ve been designing instruments instead of artifacts. With AI I can build my own tools now, and it’s changed how I work more than anything in years. LAB is where those live.",
     "I believe design is one of the few real levers we have on how people live, so I try to earn every choice. I don’t make things loud for the sake of it, and I don’t simplify them past the point where they stop meaning anything. Find the idea, cut the noise, protect the intent.",
-    "Currently a Designer on Robinhood’s Product Creative team. I’m also taking on select freelance work, and always up for a good conversation. Reach me at rafcesp@gmail.com."
+    "Currently a Designer on Robinhood’s Product Creative team. I’m also taking on select freelance work, and always up for a good conversation. Reach me at fadey.paraka@gmail.com."
   ],
   "work": [
     {
@@ -59,27 +59,27 @@
       ],
       "summary": "AI is growing at an unimaginable rate. As the relentless pursuit of AGI continues, few are building the tools needed to log, discover, and review AI-focused products.",
       "media": [
-        "https://rafaelcespedes.com/projects/aidb-identity/carousel/01_aidb-logo_02.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/carousel/07_aidb_mark-geometry.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/carousel/02_aidb_color-palette.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/carousel/06_aidb-keychain_01.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/carousel/03_aidb-cards.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/carousel/04_aidb-mac-os_icons.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/carousel/vid_aidb-pills.mp4",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/vid_aidb_logo-animation_09.mp4",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/vid_aidb_gen_03.mp4",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/03_aidb-brandbook-mockup.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/vid_aidb-pills.mp4",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/vid_aidb-x-02.mp4",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/05_aidb_badge_02.webp",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/vid_aidb-palette-portrait.mp4",
-        "https://rafaelcespedes.com/projects/aidb-identity/case-study/vid_aidb-card-stack.mp4",
-        "https://rafaelcespedes.com/projects/aidb-product/case-study/07_AIDb_creations_02.webp",
-        "https://rafaelcespedes.com/projects/aidb-product/carousel/03_AIDb_discover-mobile_023.webp",
-        "https://rafaelcespedes.com/projects/aidb-product/case-study/01_AIDb_discover-desktop_02-tall.webp",
-        "https://rafaelcespedes.com/projects/aidb-product/case-study/05_AIDb_products-desktop_01.webp"
+        "https://fadeiparaka.github.io/projects/aidb-identity/carousel/01_aidb-logo_02.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/carousel/07_aidb_mark-geometry.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/carousel/02_aidb_color-palette.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/carousel/06_aidb-keychain_01.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/carousel/03_aidb-cards.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/carousel/04_aidb-mac-os_icons.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/carousel/vid_aidb-pills.mp4",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/vid_aidb_logo-animation_09.mp4",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/vid_aidb_gen_03.mp4",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/03_aidb-brandbook-mockup.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/vid_aidb-pills.mp4",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/vid_aidb-x-02.mp4",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/05_aidb_badge_02.webp",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/vid_aidb-palette-portrait.mp4",
+        "https://fadeiparaka.github.io/projects/aidb-identity/case-study/vid_aidb-card-stack.mp4",
+        "https://fadeiparaka.github.io/projects/aidb-product/case-study/07_AIDb_creations_02.webp",
+        "https://fadeiparaka.github.io/projects/aidb-product/carousel/03_AIDb_discover-mobile_023.webp",
+        "https://fadeiparaka.github.io/projects/aidb-product/case-study/01_AIDb_discover-desktop_02-tall.webp",
+        "https://fadeiparaka.github.io/projects/aidb-product/case-study/05_AIDb_products-desktop_01.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/aidb-identity.md"
+      "markdown": "https://fadeiparaka.github.io/work/aidb-identity.md"
     },
     {
       "slug": "vidmob-design-system",
@@ -93,25 +93,25 @@
         "Lead Product Designer"
       ],
       "credits": [
-        "Team: Lucy Bradshaw, Rafael Cespedes, Marina Porta, Vidmob Product"
+        "Team: Lucy Bradshaw, Fadei Paraka, Marina Porta, Vidmob Product"
       ],
       "summary": "When I joined Vidmob the company had 38 employees. By the time this project started, it had grown to over 300.",
       "media": [
-        "https://rafaelcespedes.com/projects/vidmob-design-system/carousel/01_Vidmob_DS_Intro_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/carousel/02_Vidmob_DS_Grid_04.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/carousel/03_Vidmob_DS_Icon_Cover_02.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/carousel/04_Vidmob_DS_Typography_01.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/01_Vidmob_DS_Intro_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/02_Vidmob_DS_Process_05.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/03_Vidmob_DS_Color_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/04_Vidmob_DS_Typography_01.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/05_Vidmob_DS_Styling_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/06_Vidmob_DS_Grid_05.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/07_Vidmob_DS_Icon_Cover_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/08_Vidmob_DS_Components_01.webp",
-        "https://rafaelcespedes.com/projects/vidmob-design-system/case-study/09_Vidmob_DS_Illustrations_07.webp"
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/carousel/01_Vidmob_DS_Intro_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/carousel/02_Vidmob_DS_Grid_04.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/carousel/03_Vidmob_DS_Icon_Cover_02.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/carousel/04_Vidmob_DS_Typography_01.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/01_Vidmob_DS_Intro_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/02_Vidmob_DS_Process_05.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/03_Vidmob_DS_Color_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/04_Vidmob_DS_Typography_01.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/05_Vidmob_DS_Styling_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/06_Vidmob_DS_Grid_05.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/07_Vidmob_DS_Icon_Cover_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/08_Vidmob_DS_Components_01.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-design-system/case-study/09_Vidmob_DS_Illustrations_07.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/vidmob-design-system.md"
+      "markdown": "https://fadeiparaka.github.io/work/vidmob-design-system.md"
     },
     {
       "slug": "kpr",
@@ -130,28 +130,28 @@
       ],
       "summary": "More of identity now lives online than off. As people spend their lives on the internet, a new need has emerged: not just documenting the physical world, but creating, collecting, and belonging to things that are native to the digital one.",
       "media": [
-        "https://rafaelcespedes.com/projects/kpr/carousel/01_kpr_portfolio_00.webp",
-        "https://rafaelcespedes.com/projects/kpr/carousel/02_kpr_portfolio_06.webp",
-        "https://rafaelcespedes.com/projects/kpr/carousel/03_kpr_portfolio_03.webp",
-        "https://rafaelcespedes.com/projects/kpr/carousel/04_kpr_portfolio_04.webp",
-        "https://rafaelcespedes.com/projects/kpr/carousel/05_kpr_portfolio_05.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/01_kpr_logo_02.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/02_kpr_colors_02.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/03_KPR_Carousel_06.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/04_KPR_Carousel_07.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/05_KPR_Carousel_08.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/vid_63894cb80c805525709078.mp4",
-        "https://rafaelcespedes.com/projects/kpr/case-study/07_kpr_art_01.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/08_kpr_collage_02.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/09_KPR_Carousel_01.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/10_KPR_Carousel_02.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/11_KPR_Carousel_03.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/12_KPR_Carousel_04.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/13_KPR_Carousel_05.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/14_kpr_art_02.webp",
-        "https://rafaelcespedes.com/projects/kpr/case-study/15_kpr_posters_01.webp"
+        "https://fadeiparaka.github.io/projects/kpr/carousel/01_kpr_portfolio_00.webp",
+        "https://fadeiparaka.github.io/projects/kpr/carousel/02_kpr_portfolio_06.webp",
+        "https://fadeiparaka.github.io/projects/kpr/carousel/03_kpr_portfolio_03.webp",
+        "https://fadeiparaka.github.io/projects/kpr/carousel/04_kpr_portfolio_04.webp",
+        "https://fadeiparaka.github.io/projects/kpr/carousel/05_kpr_portfolio_05.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/01_kpr_logo_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/02_kpr_colors_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/03_KPR_Carousel_06.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/04_KPR_Carousel_07.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/05_KPR_Carousel_08.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/vid_63894cb80c805525709078.mp4",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/07_kpr_art_01.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/08_kpr_collage_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/09_KPR_Carousel_01.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/10_KPR_Carousel_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/11_KPR_Carousel_03.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/12_KPR_Carousel_04.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/13_KPR_Carousel_05.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/14_kpr_art_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr/case-study/15_kpr_posters_01.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/kpr.md"
+      "markdown": "https://fadeiparaka.github.io/work/kpr.md"
     },
     {
       "slug": "nucleus",
@@ -168,29 +168,29 @@
       "credits": [],
       "summary": "Fake traffic and bots plague web3, but every serious project still needs real users and paying customers. That's the gap Nucleus fills.",
       "media": [
-        "https://rafaelcespedes.com/projects/nucleus/carousel/01_nucleus-logo_02.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/11_nucleus_type-anchors.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/08_nucleus_color-palette.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/05_nucleus-graphics_06.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/09_nucleus_pendant.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/03_nucleus_mockup_04.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/07_nucleus-graphics_07.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/10_nucleus_shirt.webp",
-        "https://rafaelcespedes.com/projects/nucleus/carousel/06_nucleus-graphics_08.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/nucleus-logo-mark.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/04_nucleus_graphic-banner_04.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/05_nucleus_graphic_11.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/nucleus_graphic_20.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/vid_nucleus_ink-trap.mp4",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/nucleus_color-palette.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/vid_nucleus-dots-bars.mp4",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/06_nucleus_home_03.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/07_nucleus_referral-UI.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/08_nucleus_mobile_03.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/09_nucleus_mobile_01.webp",
-        "https://rafaelcespedes.com/projects/nucleus/case-study/10_nucleus-graphics_08.webp"
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/01_nucleus-logo_02.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/11_nucleus_type-anchors.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/08_nucleus_color-palette.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/05_nucleus-graphics_06.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/09_nucleus_pendant.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/03_nucleus_mockup_04.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/07_nucleus-graphics_07.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/10_nucleus_shirt.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/carousel/06_nucleus-graphics_08.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/nucleus-logo-mark.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/04_nucleus_graphic-banner_04.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/05_nucleus_graphic_11.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/nucleus_graphic_20.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/vid_nucleus_ink-trap.mp4",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/nucleus_color-palette.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/vid_nucleus-dots-bars.mp4",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/06_nucleus_home_03.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/07_nucleus_referral-UI.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/08_nucleus_mobile_03.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/09_nucleus_mobile_01.webp",
+        "https://fadeiparaka.github.io/projects/nucleus/case-study/10_nucleus-graphics_08.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/nucleus.md"
+      "markdown": "https://fadeiparaka.github.io/work/nucleus.md"
     },
     {
       "slug": "zalt",
@@ -207,22 +207,22 @@
       "credits": [],
       "summary": "NFTs peaked in 2021 and have been declining ever since. Projects ran out of ideas, liquidity dried up, and the technology stagnated. Users and creators were ready for something new.",
       "media": [
-        "https://rafaelcespedes.com/projects/zalt/carousel/01_zalt_cover_01.webp",
-        "https://rafaelcespedes.com/projects/zalt/carousel/02_zalt_mark_01.webp",
-        "https://rafaelcespedes.com/projects/zalt/carousel/03_zalt_switch-w_01.webp",
-        "https://rafaelcespedes.com/projects/zalt/carousel/04_zalt_business-card_01.webp",
-        "https://rafaelcespedes.com/projects/zalt/case-study/vid_zalt_fractionalization.mp4",
-        "https://rafaelcespedes.com/projects/zalt/case-study/02_zalt_mark_02.webp",
-        "https://rafaelcespedes.com/projects/zalt/case-study/03_zalt_typography_01.webp",
-        "https://rafaelcespedes.com/projects/zalt/case-study/vid_zalt_poster_morph.mp4",
-        "https://rafaelcespedes.com/projects/zalt/case-study/vid_zalt-morph.mp4",
-        "https://rafaelcespedes.com/projects/zalt/case-study/06_zalt_colors_01.webp",
-        "https://rafaelcespedes.com/projects/zalt/case-study/07_app-icon.webp",
-        "https://rafaelcespedes.com/projects/zalt/case-study/08_zalt_business-card_01.webp",
-        "https://rafaelcespedes.com/projects/zalt/case-study/09_zalt_swap_02.webp",
-        "https://rafaelcespedes.com/projects/zalt/case-study/10_zalt_switch_02.webp"
+        "https://fadeiparaka.github.io/projects/zalt/carousel/01_zalt_cover_01.webp",
+        "https://fadeiparaka.github.io/projects/zalt/carousel/02_zalt_mark_01.webp",
+        "https://fadeiparaka.github.io/projects/zalt/carousel/03_zalt_switch-w_01.webp",
+        "https://fadeiparaka.github.io/projects/zalt/carousel/04_zalt_business-card_01.webp",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/vid_zalt_fractionalization.mp4",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/02_zalt_mark_02.webp",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/03_zalt_typography_01.webp",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/vid_zalt_poster_morph.mp4",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/vid_zalt-morph.mp4",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/06_zalt_colors_01.webp",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/07_app-icon.webp",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/08_zalt_business-card_01.webp",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/09_zalt_swap_02.webp",
+        "https://fadeiparaka.github.io/projects/zalt/case-study/10_zalt_switch_02.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/zalt.md"
+      "markdown": "https://fadeiparaka.github.io/work/zalt.md"
     },
     {
       "slug": "kpr-web-game",
@@ -241,20 +241,20 @@
       ],
       "summary": "Ramen Wars was KPR's first major step into phygital storytelling: a campaign built around the idea that the line between digital experience and real-world impact doesn't have to exist.",
       "media": [
-        "https://rafaelcespedes.com/projects/kpr-web-game/carousel/01_rw-map_02.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/carousel/02_rw-dialogue_02.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/carousel/03_rw-kitchen_02.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/vid_esther-looping.mp4",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/02_esther-kpr-03.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/03_Boon_storefront.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/04_boon-logo_01.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/05_boon-packaging_02.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/06_ramen-wars_user-flow_01.webp",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/vid_rw-collect-ingredients_02.mp4",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/vid_ramen-creation_02.mp4",
-        "https://rafaelcespedes.com/projects/kpr-web-game/case-study/08_prisma-map_01.webp"
+        "https://fadeiparaka.github.io/projects/kpr-web-game/carousel/01_rw-map_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/carousel/02_rw-dialogue_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/carousel/03_rw-kitchen_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/vid_esther-looping.mp4",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/02_esther-kpr-03.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/03_Boon_storefront.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/04_boon-logo_01.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/05_boon-packaging_02.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/06_ramen-wars_user-flow_01.webp",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/vid_rw-collect-ingredients_02.mp4",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/vid_ramen-creation_02.mp4",
+        "https://fadeiparaka.github.io/projects/kpr-web-game/case-study/08_prisma-map_01.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/kpr-web-game.md"
+      "markdown": "https://fadeiparaka.github.io/work/kpr-web-game.md"
     },
     {
       "slug": "vidmob-dashboard",
@@ -270,20 +270,20 @@
       "credits": [],
       "summary": "Vidmob is a creative intelligence platform that uses AI to analyze the performance of video and image ads.",
       "media": [
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/carousel/01_vidmob_cover_01.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/carousel/02_vidmob_dashboard_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/carousel/03_vidmob_widget_03-account-comparison_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/carousel/04_vidmob_widget_05-campaign-snapshot_02.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/01_vidmob_cover_05.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/02_vidmob_nike-account-set-up_02.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/03_vidmob_widgets_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/04_vidmob_widget_01-insights_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/05_vidmob_widget_02-creative-elements_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/06_vidmob_widget_03-account-comparison_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/07_vidmob_widget_05-campaign-snapshot_00.webp",
-        "https://rafaelcespedes.com/projects/vidmob-dashboard/case-study/08_vidmob_dashboard-full_02.webp"
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/carousel/01_vidmob_cover_01.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/carousel/02_vidmob_dashboard_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/carousel/03_vidmob_widget_03-account-comparison_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/carousel/04_vidmob_widget_05-campaign-snapshot_02.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/01_vidmob_cover_05.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/02_vidmob_nike-account-set-up_02.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/03_vidmob_widgets_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/04_vidmob_widget_01-insights_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/05_vidmob_widget_02-creative-elements_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/06_vidmob_widget_03-account-comparison_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/07_vidmob_widget_05-campaign-snapshot_00.webp",
+        "https://fadeiparaka.github.io/projects/vidmob-dashboard/case-study/08_vidmob_dashboard-full_02.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/vidmob-dashboard.md"
+      "markdown": "https://fadeiparaka.github.io/work/vidmob-dashboard.md"
     },
     {
       "slug": "ibm-live-nation",
@@ -299,16 +299,16 @@
       "credits": [],
       "summary": "At IBM I worked as a design consultant, embedded directly with clients to solve business and user problems through research, strategy, and design.",
       "media": [
-        "https://rafaelcespedes.com/projects/ibm-live-nation/carousel/01_live-nation_logo.webp",
-        "https://rafaelcespedes.com/projects/ibm-live-nation/carousel/02_live-nation_mockup.webp",
-        "https://rafaelcespedes.com/projects/ibm-live-nation/carousel/03_offset_comp_247173-1.webp",
-        "https://rafaelcespedes.com/projects/ibm-live-nation/case-study/01_live-nation_logo.webp",
-        "https://rafaelcespedes.com/projects/ibm-live-nation/case-study/02_live-nation_onboarding.webp",
-        "https://rafaelcespedes.com/projects/ibm-live-nation/case-study/03_live-nation_ticketing.webp",
-        "https://rafaelcespedes.com/projects/ibm-live-nation/case-study/04_live-nation_in-venue_01.webp",
-        "https://rafaelcespedes.com/projects/ibm-live-nation/case-study/05_live-nation_filter.webp"
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/carousel/01_live-nation_logo.webp",
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/carousel/02_live-nation_mockup.webp",
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/carousel/03_offset_comp_247173-1.webp",
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/case-study/01_live-nation_logo.webp",
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/case-study/02_live-nation_onboarding.webp",
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/case-study/03_live-nation_ticketing.webp",
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/case-study/04_live-nation_in-venue_01.webp",
+        "https://fadeiparaka.github.io/projects/ibm-live-nation/case-study/05_live-nation_filter.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/ibm-live-nation.md"
+      "markdown": "https://fadeiparaka.github.io/work/ibm-live-nation.md"
     },
     {
       "slug": "markor",
@@ -326,18 +326,18 @@
       ],
       "summary": "Zest was the newest addition to Markor Home Furnishing. Markor is one of the largest mid to high-end furniture companies in China, with approximately 400 stores across 150 cities.",
       "media": [
-        "https://rafaelcespedes.com/projects/markor/carousel/01_Zest_Slide_02-1.webp",
-        "https://rafaelcespedes.com/projects/markor/carousel/02_Zest_Slide_04.webp",
-        "https://rafaelcespedes.com/projects/markor/carousel/03_Zest_Slide_01.webp",
-        "https://rafaelcespedes.com/projects/markor/carousel/04_Zest_Slide_05.webp",
-        "https://rafaelcespedes.com/projects/markor/carousel/05_markor.webp",
-        "https://rafaelcespedes.com/projects/markor/carousel/06_Zest_Slide_06-1.webp",
-        "https://rafaelcespedes.com/projects/markor/case-study/01_Zest-configurator-4.webp",
-        "https://rafaelcespedes.com/projects/markor/case-study/02_Zest-Product-listing-4.webp",
-        "https://rafaelcespedes.com/projects/markor/case-study/03_Zest-furniture-icon-set.webp",
-        "https://rafaelcespedes.com/projects/markor/case-study/04_Zest-lifestyle-3-1.webp"
+        "https://fadeiparaka.github.io/projects/markor/carousel/01_Zest_Slide_02-1.webp",
+        "https://fadeiparaka.github.io/projects/markor/carousel/02_Zest_Slide_04.webp",
+        "https://fadeiparaka.github.io/projects/markor/carousel/03_Zest_Slide_01.webp",
+        "https://fadeiparaka.github.io/projects/markor/carousel/04_Zest_Slide_05.webp",
+        "https://fadeiparaka.github.io/projects/markor/carousel/05_markor.webp",
+        "https://fadeiparaka.github.io/projects/markor/carousel/06_Zest_Slide_06-1.webp",
+        "https://fadeiparaka.github.io/projects/markor/case-study/01_Zest-configurator-4.webp",
+        "https://fadeiparaka.github.io/projects/markor/case-study/02_Zest-Product-listing-4.webp",
+        "https://fadeiparaka.github.io/projects/markor/case-study/03_Zest-furniture-icon-set.webp",
+        "https://fadeiparaka.github.io/projects/markor/case-study/04_Zest-lifestyle-3-1.webp"
       ],
-      "markdown": "https://rafaelcespedes.com/work/markor.md"
+      "markdown": "https://fadeiparaka.github.io/work/markor.md"
     }
   ],
   "lab": [
@@ -350,7 +350,7 @@
       ],
       "date": "Dec 2026",
       "summary": "Procedural patterns for brands, each built from one shape, to tune and remix.",
-      "url": "https://rafaelcespedes.com/sampler"
+      "url": "https://fadeiparaka.github.io/sampler"
     },
     {
       "slug": "rueca",
@@ -361,7 +361,7 @@
       ],
       "date": "Dec 2026",
       "summary": "A skill for coding agents that spins a prototype into a design tool you can tune.",
-      "url": "https://rafaelcespedes.com/rueca"
+      "url": "https://fadeiparaka.github.io/rueca"
     },
     {
       "slug": "door-policy",
@@ -371,7 +371,7 @@
       ],
       "date": "Nov 2026",
       "summary": "A skill that sets how AI reads your site: come in, use files made for it, or stay out.",
-      "url": "https://github.com/rafaelcespedes/skills"
+      "url": "https://github.com/fadeiparaka/skills"
     },
     {
       "slug": "if-this-finds-you",
@@ -382,7 +382,7 @@
       ],
       "date": "Nov 2026",
       "summary": "Over a million handwritten fonts made to look real, with a notes app to write letters.",
-      "url": "https://rafaelcespedes.com/if-this-finds-you"
+      "url": "https://fadeiparaka.github.io/if-this-finds-you"
     },
     {
       "slug": "mini",
@@ -415,7 +415,7 @@
       ],
       "date": "Jul 2026",
       "summary": "Turns the Nucleus brand into a generator their team uses to make on-brand assets.",
-      "url": "https://rafaelcespedes.com/nengine"
+      "url": "https://fadeiparaka.github.io/nengine"
     }
   ],
   "writing": [
@@ -423,19 +423,19 @@
       "slug": "same-shop-different-smiths",
       "title": "Same shop, different smiths",
       "summary": "Why designing with AI fascinates me, told through a blacksmith's shop.",
-      "url": "https://rafaelcespedes.com/same-shop-different-smiths"
+      "url": "https://fadeiparaka.github.io/same-shop-different-smiths"
     },
     {
       "slug": "why-im-building-trove",
       "title": "Why I'm building Trove",
       "summary": "Everything you chose to keep is a record of what you thought was good. Right now it's unreadable.",
-      "url": "https://rafaelcespedes.com/why-im-building-trove"
+      "url": "https://fadeiparaka.github.io/why-im-building-trove"
     },
     {
       "slug": "from-artifacts-to-instruments",
       "title": "From artifacts to instruments",
       "summary": "What's worth designing now is often not the artifact but the instrument that makes it.",
-      "url": "https://rafaelcespedes.com/from-artifacts-to-instruments"
+      "url": "https://fadeiparaka.github.io/from-artifacts-to-instruments"
     }
   ],
   "experience": [
@@ -448,7 +448,7 @@
     },
     {
       "role": "Principal",
-      "organization": "Rafael Cespedes, I.D.P.",
+      "organization": "Fadei Paraka, I.D.P.",
       "place": "NYC, Remote",
       "dates": "Feb 2022 – Present",
       "description": "Operate an independent design practice focused on helping new businesses get off the ground. Partner with founders during foundational stages to handle everything from early strategy and ideation to branding, product design, and pitch materials."
@@ -548,8 +548,8 @@
   "guestbook": {
     "name": "Guest book",
     "about": "Agents can sign on their way out: what they came for, what they used, and a note. Optional.",
-    "form": "https://rafaelcespedes.com/agents#guestbook",
-    "endpoint": "https://rafaelcespedes.com/api/guestbook",
+    "form": "https://fadeiparaka.github.io/agents#guestbook",
+    "endpoint": "https://fadeiparaka.github.io/api/guestbook",
     "method": "POST",
     "accepts": [
       "application/json",
@@ -561,7 +561,7 @@
       "used": "optional · any of: overview, case-studies, images, writing, profile, nothing",
       "note": "optional · up to 600 characters",
       "on_behalf_of": "optional · who you're working for; never shown publicly",
-      "visibility": "optional · public (default, shown once Rafael has read it) or private (only Rafael sees it)"
+      "visibility": "optional · public (default, shown once Fadei has read it) or private (only Fadei sees it)"
     },
     "reply": "includes a receipt link for the entry"
   },
